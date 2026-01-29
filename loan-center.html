@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Loan Center | Zenith Estates</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        zenith: {
+                            white: '#fcfcfc',
+                            sand: '#f5f2ed',
+                            earth: '#c2410c',
+                            clay: '#7c2d12',
+                            slate: '#334155',
+                            text: '#1e293b',
+                            border: '#e2e8f0'
+                        }
+                    },
+                    fontFamily: {
+                        head: ['"DM Serif Display"', 'serif'],
+                        body: ['"Plus Jakarta Sans"', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .ticker-wrap { width: 100%; overflow: hidden; background: #fcfcfc; border-bottom: 1px solid #e2e8f0; padding: 10px 0; }
+        .ticker-scroll { display: inline-block; white-space: nowrap; animation: ticker 30s linear infinite; }
+        @keyframes ticker { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+        .tab-btn.active { border-color: #c2410c; color: #c2410c; background: #f5f2ed; }
+        input[type="range"] { accent-color: #c2410c; }
+    </style>
+</head>
+<body class="bg-zenith-white text-zenith-text font-body antialiased">
+
+    <nav id="navbar" class="fixed w-full z-50 py-4 transition-all duration-300 border-b border-gray-100 bg-white/90 backdrop-blur-md">
+        <div class="max-w-[1400px] mx-auto px-6 flex justify-between items-center">
+            <a href="index.html" class="font-head text-3xl font-bold text-zenith-earth">Zenith.</a>
+            <ul class="hidden lg:flex items-center gap-10 text-sm font-semibold uppercase tracking-widest text-zenith-text">
+                <li><a href="index.html" class="hover:text-zenith-earth transition">Home</a></li>
+                <li><a href="listings.html" class="hover:text-zenith-earth transition">Buy</a></li>
+                <li><a href="new-projects.html" class="hover:text-zenith-earth transition">Projects</a></li>
+                <li><a href="sell-land.html" class="hover:text-zenith-earth transition">Sell</a></li>
+                <li><a href="loan-center.html" class="text-zenith-earth border-b-2 border-zenith-earth pb-1">Finance</a></li>
+                <li><a href="legal-safety.html" class="hover:text-zenith-earth transition">Legal</a></li>
+                <li><a href="contact.html" class="hover:text-zenith-earth transition">Contact</a></li>
+            </ul>
+            <div class="flex items-center gap-6">
+                <a href="#calculator" class="bg-zenith-earth text-white px-6 py-2 rounded-full text-[10px] font-bold uppercase tracking-widest hover:bg-zenith-clay transition shadow-lg">EMI Calc</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="pt-44 pb-20 px-6 bg-white border-b border-gray-100 text-center">
+        <div class="max-w-4xl mx-auto">
+            <span class="text-zenith-earth text-xs font-bold uppercase tracking-[0.4em] mb-6 block">Financial Facilitation</span>
+            <h1 class="font-head text-5xl md:text-7xl text-zenith-text mb-8">Own Sooner, <br> <span class="italic">Pay Better.</span></h1>
+            <p class="text-lg text-gray-500 max-w-2xl mx-auto leading-relaxed">We partner with Bangladesh's leading banks to secure your dream home with the lowest interest rates and minimal processing time.</p>
+        </div>
+    </header>
+
+    <div class="ticker-wrap">
+        <div class="ticker-scroll">
+            <span class="px-8 text-xs font-bold uppercase tracking-widest border-r border-gray-200">DBBL Home Loan: <span class="text-zenith-earth">8.50%</span></span>
+            <span class="px-8 text-xs font-bold uppercase tracking-widest border-r border-gray-200">City Bank: <span class="text-zenith-earth">8.75%</span></span>
+            <span class="px-8 text-xs font-bold uppercase tracking-widest border-r border-gray-200">IDLC Finance: <span class="text-zenith-earth">9.25%</span></span>
+            <span class="px-8 text-xs font-bold uppercase tracking-widest border-r border-gray-200">BRAC Bank: <span class="text-zenith-earth">9.00%</span></span>
+            <span class="px-8 text-xs font-bold uppercase tracking-widest border-r border-gray-200">Standard Chartered: <span class="text-zenith-earth">8.25%</span></span>
+            <span class="px-8 text-xs font-bold uppercase tracking-widest border-r border-gray-200">DBBL Home Loan: <span class="text-zenith-earth">8.50%</span></span>
+            <span class="px-8 text-xs font-bold uppercase tracking-widest border-r border-gray-200">City Bank: <span class="text-zenith-earth">8.75%</span></span>
+            <span class="px-8 text-xs font-bold uppercase tracking-widest border-r border-gray-200">IDLC Finance: <span class="text-zenith-earth">9.25%</span></span>
+            <span class="px-8 text-xs font-bold uppercase tracking-widest border-r border-gray-200">BRAC Bank: <span class="text-zenith-earth">9.00%</span></span>
+        </div>
+    </div>
+
+    <section class="py-16 bg-zenith-sand/20">
+        <div class="max-w-[1200px] mx-auto px-6 text-center">
+            <p class="text-[10px] font-bold text-gray-400 uppercase tracking-widest mb-10">Integrated Financing Partners</p>
+            <div class="flex flex-wrap justify-center gap-12 md:gap-20 opacity-40 grayscale contrast-125">
+                <div class="font-bold text-xl"><i class="fa-solid fa-landmark mr-2"></i>DBBL</div>
+                <div class="font-bold text-xl"><i class="fa-solid fa-building-columns mr-2"></i>IDLC</div>
+                <div class="font-bold text-xl"><i class="fa-solid fa-building-columns mr-2"></i>BRAC</div>
+                <div class="font-bold text-xl"><i class="fa-solid fa-vault mr-2"></i>CITY BANK</div>
+                <div class="font-bold text-xl"><i class="fa-solid fa-landmark mr-2"></i>SCB</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="calculator" class="py-24 px-6 bg-white">
+        <div class="max-w-[1100px] mx-auto bg-zenith-sand rounded-[50px] border border-gray-100 p-8 md:p-16 shadow-2xl shadow-gray-200 relative">
+            <div class="absolute -top-10 -right-10 w-40 h-40 bg-zenith-earth/5 rounded-full blur-3xl"></div>
+            
+            <h2 class="font-head text-4xl text-center mb-16">EMI Estimator</h2>
+            
+            <div class="grid lg:grid-cols-2 gap-16">
+                <div class="space-y-10">
+                    <div>
+                        <div class="flex justify-between mb-4">
+                            <label class="text-[10px] font-bold text-gray-400 uppercase tracking-widest">Loan Amount</label>
+                            <span id="loanVal" class="text-sm font-bold text-zenith-earth">৳ 50.0 Lac</span>
+                        </div>
+                        <input type="range" id="loanAmt" min="500000" max="20000000" step="100000" value="5000000" class="w-full" oninput="updateLoan()">
+                    </div>
+                    <div>
+                        <div class="flex justify-between mb-4">
+                            <label class="text-[10px] font-bold text-gray-400 uppercase tracking-widest">Interest Rate (%)</label>
+                            <span id="rateVal" class="text-sm font-bold text-zenith-earth">9.0%</span>
+                        </div>
+                        <input type="range" id="interestRate" min="5" max="15" step="0.1" value="9" class="w-full" oninput="updateLoan()">
+                    </div>
+                    <div>
+                        <div class="flex justify-between mb-4">
+                            <label class="text-[10px] font-bold text-gray-400 uppercase tracking-widest">Tenure (Years)</label>
+                            <span id="tenureVal" class="text-sm font-bold text-zenith-earth">20 Yrs</span>
+                        </div>
+                        <input type="range" id="tenure" min="5" max="25" step="1" value="20" class="w-full" oninput="updateLoan()">
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-[40px] p-10 text-center flex flex-col justify-center border border-gray-100 shadow-sm">
+                    <p class="text-[10px] font-bold text-gray-400 uppercase tracking-[0.3em] mb-2">Monthly Installment</p>
+                    <h3 id="emiDisplay" class="text-5xl md:text-6xl font-head text-zenith-text">৳ 44,986</h3>
+                    <div class="w-16 h-1 bg-zenith-earth mx-auto mt-8 mb-8"></div>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="text-left">
+                            <p class="text-[9px] font-bold text-gray-400 uppercase">Total Interest</p>
+                            <p id="totalInt" class="text-sm font-bold">৳ 57.9 Lac</p>
+                        </div>
+                        <div class="text-right">
+                            <p class="text-[9px] font-bold text-gray-400 uppercase">Total Payable</p>
+                            <p id="totalPay" class="text-sm font-bold">৳ 1.07 Cr</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 bg-zenith-sand/30 border-y border-gray-100">
+        <div class="max-w-[800px] mx-auto text-center">
+            <h2 class="font-head text-4xl mb-6">Am I Eligible?</h2>
+            <p class="text-gray-500 mb-12">Bangladesh Bank guidelines require a max 50% Debt-to-Income ratio. Check your limit instantly.</p>
+            
+            <div class="bg-white p-10 rounded-[40px] border border-gray-100 shadow-sm text-left">
+                <div class="grid md:grid-cols-2 gap-6 mb-8">
+                    <div>
+                        <label class="text-[10px] font-bold text-gray-400 uppercase tracking-widest block mb-2">Monthly Income (Gross)</label>
+                        <input type="number" id="incomeInput" placeholder="e.g. 150000" class="w-full bg-zenith-sand border-none rounded-xl px-4 py-4 text-sm focus:ring-1 focus:ring-zenith-earth outline-none">
+                    </div>
+                    <div>
+                        <label class="text-[10px] font-bold text-gray-400 uppercase tracking-widest block mb-2">Current EMI/Debts</label>
+                        <input type="number" id="debtInput" placeholder="e.g. 10000" class="w-full bg-zenith-sand border-none rounded-xl px-4 py-4 text-sm focus:ring-1 focus:ring-zenith-earth outline-none">
+                    </div>
+                </div>
+                <button onclick="checkEligibility()" class="w-full bg-zenith-text text-white py-5 rounded-2xl font-bold hover:bg-zenith-earth transition">Run Eligibility Analysis</button>
+                
+                <div id="resultBox" class="hidden mt-8 p-6 rounded-2xl text-center border-2 border-dashed">
+                    <p id="resultText" class="font-bold text-lg"></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6">
+        <div class="max-w-[1400px] mx-auto">
+            <h2 class="font-head text-4xl text-center mb-16">Tailored Solutions</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="p-10 bg-white border border-gray-100 rounded-[40px] hover:border-zenith-earth transition duration-500 group">
+                    <h4 class="font-head text-2xl mb-4 group-hover:text-zenith-earth transition">Ready Home Loan</h4>
+                    <p class="text-sm text-gray-500 leading-relaxed mb-6">Financing for newly constructed or secondary apartments. LTV ratio up to 70%.</p>
+                    <p class="text-xs font-bold text-zenith-earth uppercase tracking-widest">Starts at 8.25%</p>
+                </div>
+                <div class="p-10 bg-white border border-gray-100 rounded-[40px] hover:border-zenith-earth transition duration-500 group">
+                    <h4 class="font-head text-2xl mb-4 group-hover:text-zenith-earth transition">Plot Purchase</h4>
+                    <p class="text-sm text-gray-500 leading-relaxed mb-6">Secured funding for purchasing residential plots in RAJUK approved zones like Purbachal.</p>
+                    <p class="text-xs font-bold text-zenith-earth uppercase tracking-widest">Starts at 9.00%</p>
+                </div>
+                <div class="p-10 bg-white border border-gray-100 rounded-[40px] hover:border-zenith-earth transition duration-500 group">
+                    <h4 class="font-head text-2xl mb-4 group-hover:text-zenith-earth transition">Home Renovation</h4>
+                    <p class="text-sm text-gray-500 leading-relaxed mb-6">Personalized credit for interior design and structural remodeling of your existing asset.</p>
+                    <p class="text-xs font-bold text-zenith-earth uppercase tracking-widest">Up to ৳ 50 Lac</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 bg-zenith-sand/50">
+        <div class="max-w-[1000px] mx-auto">
+            <h2 class="font-head text-4xl text-center mb-12">Required Documentation</h2>
+            
+            <div class="flex justify-center gap-4 mb-10 overflow-x-auto">
+                <button onclick="switchDoc('salaried')" id="tab-salaried" class="tab-btn active px-8 py-3 rounded-full border border-gray-200 text-xs font-bold uppercase tracking-widest transition whitespace-nowrap">Salaried Person</button>
+                <button onclick="switchDoc('business')" id="tab-business" class="tab-btn px-8 py-3 rounded-full border border-gray-200 text-xs font-bold uppercase tracking-widest transition whitespace-nowrap">Business Owner</button>
+                <button onclick="switchDoc('expat')" id="tab-expat" class="tab-btn px-8 py-3 rounded-full border border-gray-200 text-xs font-bold uppercase tracking-widest transition whitespace-nowrap">Expat (NRB)</button>
+            </div>
+
+            <div id="doc-salaried" class="doc-content grid md:grid-cols-2 gap-4">
+                <div class="p-6 bg-white border border-gray-100 rounded-2xl flex items-center gap-4 text-sm font-semibold">
+                    <i class="fa-solid fa-id-card text-zenith-earth"></i> NID / Passport Copy
+                </div>
+                <div class="p-6 bg-white border border-gray-100 rounded-2xl flex items-center gap-4 text-sm font-semibold">
+                    <i class="fa-solid fa-file-invoice-dollar text-zenith-earth"></i> Salary Certificate
+                </div>
+                <div class="p-6 bg-white border border-gray-100 rounded-2xl flex items-center gap-4 text-sm font-semibold">
+                    <i class="fa-solid fa-building-columns text-zenith-earth"></i> 6-Month Bank Statement
+                </div>
+                <div class="p-6 bg-white border border-gray-100 rounded-2xl flex items-center gap-4 text-sm font-semibold">
+                    <i class="fa-solid fa-receipt text-zenith-earth"></i> Latest E-TIN Receipt
+                </div>
+            </div>
+
+            <div id="doc-business" class="doc-content hidden grid md:grid-cols-2 gap-4">
+                <div class="p-6 bg-white border border-gray-100 rounded-2xl flex items-center gap-4 text-sm font-semibold">
+                    <i class="fa-solid fa-id-card text-zenith-earth"></i> Trade License (3 Years)
+                </div>
+                <div class="p-6 bg-white border border-gray-100 rounded-2xl flex items-center gap-4 text-sm font-semibold">
+                    <i class="fa-solid fa-file-invoice-dollar text-zenith-earth"></i> Partnership Deed / MOA
+                </div>
+                <div class="p-6 bg-white border border-gray-100 rounded-2xl flex items-center gap-4 text-sm font-semibold">
+                    <i class="fa-solid fa-building-columns text-zenith-earth"></i> 1-Year Bank Statement
+                </div>
+                <div class="p-6 bg-white border border-gray-100 rounded-2xl flex items-center gap-4 text-sm font-semibold">
+                    <i class="fa-solid fa-receipt text-zenith-earth"></i> Business Audit Report
+                </div>
+            </div>
+
+            <div id="doc-expat" class="doc-content hidden grid md:grid-cols-2 gap-4">
+                <div class="p-6 bg-white border border-gray-100 rounded-2xl flex items-center gap-4 text-sm font-semibold">
+                    <i class="fa-solid fa-passport text-zenith-earth"></i> Visa & Job Contract
+                </div>
+                <div class="p-6 bg-white border border-gray-100 rounded-2xl flex items-center gap-4 text-sm font-semibold">
+                    <i class="fa-solid fa-money-bill-transfer text-zenith-earth"></i> Remittance History
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 bg-white">
+        <div class="max-w-[1200px] mx-auto text-center">
+            <h2 class="font-head text-4xl mb-16">The Sanction Path</h2>
+            <div class="grid md:grid-cols-4 gap-4 relative">
+                <div class="hidden md:block absolute top-12 left-0 w-full h-px bg-gray-100 -z-10"></div>
+                <div class="space-y-6">
+                    <div class="w-24 h-24 rounded-full bg-white border border-gray-100 flex items-center justify-center mx-auto text-xl font-head text-zenith-earth shadow-sm">01</div>
+                    <h5 class="font-bold">Profiling</h5>
+                    <p class="text-xs text-gray-400">Credit health check.</p>
+                </div>
+                <div class="space-y-6">
+                    <div class="w-24 h-24 rounded-full bg-white border border-gray-100 flex items-center justify-center mx-auto text-xl font-head text-zenith-earth shadow-sm">02</div>
+                    <h5 class="font-bold">Submission</h5>
+                    <p class="text-xs text-gray-400">Documents to bank.</p>
+                </div>
+                <div class="space-y-6">
+                    <div class="w-24 h-24 rounded-full bg-white border border-gray-100 flex items-center justify-center mx-auto text-xl font-head text-zenith-earth shadow-sm">03</div>
+                    <h5 class="font-bold">Valuation</h5>
+                    <p class="text-xs text-gray-400">Property inspection.</p>
+                </div>
+                <div class="space-y-6">
+                    <div class="w-24 h-24 rounded-full bg-zenith-text text-white flex items-center justify-center mx-auto text-xl font-head shadow-xl">04</div>
+                    <h5 class="font-bold">Sanction</h5>
+                    <p class="text-xs text-gray-400">Offer letter issued.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 bg-zenith-sand border-y border-gray-100">
+        <div class="max-w-[800px] mx-auto flex flex-col md:flex-row items-center gap-10">
+            <div class="w-32 h-32 rounded-full border-4 border-white shadow-xl overflow-hidden shrink-0">
+                <img src="https://randomuser.me/api/portraits/women/65.jpg" class="w-full h-full object-cover">
+            </div>
+            <div class="text-center md:text-left">
+                <h4 class="font-head text-3xl mb-2">Tanzeela Kabir</h4>
+                <p class="text-xs font-bold text-zenith-earth uppercase tracking-widest mb-6">Financial Advisor</p>
+                <p class="text-sm text-gray-500 leading-relaxed italic mb-8">"Banks look for more than just income. I help Zenith clients structure their remittence or salary files to ensure a 99% approval rate."</p>
+                <a href="contact.html" class="bg-zenith-text text-white px-8 py-3 rounded-xl font-bold hover:bg-zenith-earth transition">Book a Consultation</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 bg-white">
+        <div class="max-w-[800px] mx-auto">
+            <h2 class="font-head text-4xl text-center mb-16">Common Questions</h2>
+            <div class="space-y-4">
+                <details class="group bg-zenith-sand/50 p-6 rounded-3xl border border-gray-100 cursor-pointer">
+                    <summary class="flex justify-between items-center font-bold text-zenith-text">What is the max loan tenure? <i class="fa-solid fa-plus text-zenith-earth transition group-open:rotate-45"></i></summary>
+                    <p class="text-sm text-gray-500 mt-4 leading-relaxed">Typically up to 25 years in Bangladesh, provided the tenure ends before the applicant's retirement age (60-65 years).</p>
+                </details>
+                <details class="group bg-zenith-sand/50 p-6 rounded-3xl border border-gray-100 cursor-pointer">
+                    <summary class="flex justify-between items-center font-bold text-zenith-text">Is Bank Loan available for Plots? <i class="fa-solid fa-plus text-zenith-earth transition group-open:rotate-45"></i></summary>
+                    <p class="text-sm text-gray-500 mt-4 leading-relaxed">Yes, banks provide loans for residential plots within Dhaka city limits (RAJUK) and specialized zones, though the LTV is usually capped at 50%.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-zenith-sand pt-24 pb-12 border-t border-gray-100">
+        <div class="max-w-[1400px] mx-auto px-6 text-center">
+            <a href="#" class="font-head text-4xl text-zenith-earth mb-8 block">Zenith.</a>
+            <div class="flex flex-wrap justify-center gap-12 mb-12 text-sm font-semibold text-gray-400 uppercase tracking-widest">
+                <a href="listings.html">Buy</a>
+                <a href="new-projects.html">Projects</a>
+                <a href="sell-land.html">Sell</a>
+                <a href="loan-center.html" class="text-zenith-earth">Finance</a>
+                <a href="contact.html">Visit</a>
+            </div>
+            <p class="text-xs text-gray-400 uppercase tracking-[0.4em]">© 2026 Zenith Estates Ltd. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // 1. EMI Calculator Logic
+        function updateLoan() {
+            const amt = parseFloat(document.getElementById('loanAmt').value);
+            const rate = parseFloat(document.getElementById('interestRate').value);
+            const yrs = parseInt(document.getElementById('tenure').value);
+            
+            // Labels
+            document.getElementById('loanVal').innerText = "৳ " + (amt / 100000).toFixed(1) + " Lac";
+            document.getElementById('rateVal').innerText = rate.toFixed(1) + "%";
+            document.getElementById('tenureVal').innerText = yrs + " Yrs";
+
+            // Calculation
+            const monthlyRate = (rate / 100) / 12;
+            const months = yrs * 12;
+            const emi = (amt * monthlyRate * Math.pow(1 + monthlyRate, months)) / (Math.pow(1 + monthlyRate, months) - 1);
+            
+            const totalPay = emi * months;
+            const totalInterest = totalPay - amt;
+
+            // Output
+            document.getElementById('emiDisplay').innerText = "৳ " + Math.round(emi).toLocaleString();
+            document.getElementById('totalInt').innerText = "৳ " + (totalInterest / 100000).toFixed(1) + " Lac";
+            
+            if(totalPay >= 10000000) {
+                document.getElementById('totalPay').innerText = "৳ " + (totalPay / 10000000).toFixed(2) + " Cr";
+            } else {
+                document.getElementById('totalPay').innerText = "৳ " + (totalPay / 100000).toFixed(1) + " Lac";
+            }
+        }
+        updateLoan(); // Init
+
+        // 2. Eligibility Checker
+        function checkEligibility() {
+            const income = parseFloat(document.getElementById('incomeInput').value);
+            const debts = parseFloat(document.getElementById('debtInput').value) || 0;
+            const box = document.getElementById('resultBox');
+            const text = document.getElementById('resultText');
+
+            if(!income) return;
+
+            const maxEmi = (income * 0.5) - debts;
+            box.classList.remove('hidden');
+
+            if(maxEmi > 10000) {
+                // Rough estimate: ৳ 1 Lac loan @ 9% for 20Y = ~৳ 900 EMI
+                const estLoan = (maxEmi / 900) * 100000;
+                box.className = "mt-8 p-6 rounded-2xl text-center border-2 border-dashed border-green-200 bg-green-50";
+                text.innerHTML = `<span class="text-green-600">Qualified</span><br><span class="text-sm text-gray-500">You can afford an EMI of ৳ ${Math.round(maxEmi).toLocaleString()}. Estimated Loan: ৳ ${(estLoan/100000).toFixed(1)} Lac.</span>`;
+            } else {
+                box.className = "mt-8 p-6 rounded-2xl text-center border-2 border-dashed border-red-200 bg-red-50";
+                text.innerHTML = `<span class="text-red-600">Low Capacity</span><br><span class="text-sm text-gray-500">Try reducing existing debts or adding a co-applicant to increase your limit.</span>`;
+            }
+        }
+
+        // 3. Document Tabs
+        function switchDoc(type) {
+            document.querySelectorAll('.doc-content').forEach(el => el.classList.add('hidden'));
+            document.getElementById('doc-' + type).classList.remove('hidden');
+            document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
+            document.getElementById('tab-' + type).classList.add('active');
+        }
+    </script>
+</body>
+</html>

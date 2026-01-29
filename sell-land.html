@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sell with Zenith | Landowner & Vendor Portal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        zenith: {
+                            white: '#fcfcfc',
+                            sand: '#f5f2ed',
+                            earth: '#c2410c',
+                            clay: '#7c2d12',
+                            slate: '#334155',
+                            text: '#1e293b',
+                            border: '#e2e8f0'
+                        }
+                    },
+                    fontFamily: {
+                        head: ['"DM Serif Display"', 'serif'],
+                        body: ['"Plus Jakarta Sans"', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .option-card.active { border-color: #c2410c; background-color: white; box-shadow: 0 20px 40px rgba(194, 65, 12, 0.05); }
+        input[type="number"]::-webkit-inner-spin-button { display: none; }
+    </style>
+</head>
+<body class="bg-zenith-white text-zenith-text font-body antialiased">
+
+    <nav id="navbar" class="fixed w-full z-50 py-4 transition-all duration-300 border-b border-gray-100 bg-white/90 backdrop-blur-md">
+        <div class="max-w-[1400px] mx-auto px-6 flex justify-between items-center">
+            <a href="index.html" class="font-head text-3xl font-bold text-zenith-earth">Zenith.</a>
+            <ul class="hidden lg:flex items-center gap-10 text-sm font-semibold uppercase tracking-widest text-zenith-text">
+                <li><a href="index.html" class="hover:text-zenith-earth transition">Home</a></li>
+                <li><a href="listings.html" class="hover:text-zenith-earth transition">Buy</a></li>
+                <li><a href="new-projects.html" class="hover:text-zenith-earth transition">Projects</a></li>
+                <li><a href="sell-land.html" class="text-zenith-earth border-b-2 border-zenith-earth pb-1">Sell</a></li>
+                <li><a href="loan-center.html" class="hover:text-zenith-earth transition">Finance</a></li>
+                <li><a href="legal-safety.html" class="hover:text-zenith-earth transition">Legal</a></li>
+                <li><a href="contact.html" class="hover:text-zenith-earth transition">Contact</a></li>
+            </ul>
+            <div class="flex items-center gap-6">
+                <a href="#valuation" class="bg-zenith-earth text-white px-6 py-2 rounded-full text-[10px] font-bold uppercase tracking-widest hover:bg-zenith-clay transition shadow-lg">Get Valuation</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="pt-44 pb-20 px-6 bg-white border-b border-gray-100 relative overflow-hidden">
+        <div class="max-w-[1400px] mx-auto grid lg:grid-cols-2 gap-12 items-center">
+            <div>
+                <span class="text-zenith-earth text-xs font-bold uppercase tracking-[0.4em] mb-6 block">Premium Seller Services</span>
+                <h1 class="font-head text-5xl md:text-7xl text-zenith-text mb-8">Your Legacy, <br> <span class="italic">Valued Right.</span></h1>
+                <p class="text-lg text-gray-500 max-w-xl leading-relaxed mb-10">Whether you own a luxury penthouse in Gulshan or a prime plot in Purbachal, we ensure a discreet, data-driven, and high-value transaction.</p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#valuation" class="px-10 py-4 bg-zenith-text text-white font-bold rounded-xl text-center hover:bg-zenith-earth transition">Calculate Value</a>
+                    <a href="#jv" class="px-10 py-4 border border-gray-200 text-zenith-text font-bold rounded-xl text-center hover:bg-zenith-sand transition">Joint Venture Partner</a>
+                </div>
+            </div>
+            <div class="relative hidden lg:block">
+                <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?q=80&w=800" class="rounded-[60px] shadow-2xl grayscale hover:grayscale-0 transition duration-700">
+                <div class="absolute -bottom-6 -right-6 bg-zenith-sand p-8 rounded-3xl border border-white shadow-xl">
+                    <p class="text-3xl font-head text-zenith-earth">৳ 500Cr+</p>
+                    <p class="text-[10px] font-bold text-gray-400 uppercase tracking-widest mt-1">Successfully Transacted</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="valuation" class="py-24 px-6 bg-zenith-sand/20">
+        <div class="max-w-[1000px] mx-auto bg-white border border-gray-100 rounded-[50px] p-8 md:p-16 shadow-2xl shadow-gray-200 relative overflow-hidden">
+            <h2 class="font-head text-4xl text-center mb-12">Instant Price Estimator</h2>
+            
+            <div class="grid md:grid-cols-2 gap-12">
+                <div class="space-y-8">
+                    <div>
+                        <label class="text-[10px] font-bold text-gray-400 uppercase tracking-widest block mb-3">Asset Location</label>
+                        <select id="locRate" class="w-full bg-zenith-sand border-none rounded-xl px-4 py-4 text-sm focus:ring-1 focus:ring-zenith-earth outline-none">
+                            <option value="18500">Gulshan 1 & 2 (Premium)</option>
+                            <option value="16000">Banani / Baridhara</option>
+                            <option value="11500">Bashundhara R/A</option>
+                            <option value="8500">Uttara (Sectors 1-14)</option>
+                            <option value="7500">Dhanmondi / Lalmatia</option>
+                        </select>
+                    </div>
+                    
+                    <div class="flex gap-4">
+                        <div class="flex-1">
+                            <label class="text-[10px] font-bold text-gray-400 uppercase tracking-widest block mb-3">Asset Type</label>
+                            <select id="assetType" class="w-full bg-zenith-sand border-none rounded-xl px-4 py-4 text-sm focus:ring-1 focus:ring-zenith-earth outline-none" onchange="updateUnits()">
+                                <option value="apt">Apartment</option>
+                                <option value="land">Land Plot</option>
+                            </select>
+                        </div>
+                        <div class="flex-1">
+                            <label id="unitLabel" class="text-[10px] font-bold text-gray-400 uppercase tracking-widest block mb-3">Size (Sft)</label>
+                            <input type="number" id="sizeInput" placeholder="e.g. 2500" class="w-full bg-zenith-sand border-none rounded-xl px-4 py-4 text-sm focus:ring-1 focus:ring-zenith-earth outline-none">
+                        </div>
+                    </div>
+
+                    <button onclick="calculateValue()" class="w-full bg-zenith-earth text-white font-bold py-4 rounded-xl hover:bg-zenith-clay transition shadow-xl shadow-zenith-earth/20">Analyze Market Value</button>
+                </div>
+
+                <div class="bg-zenith-sand rounded-[30px] p-10 flex flex-col justify-center text-center border border-white">
+                    <p class="text-[10px] font-bold text-gray-400 uppercase tracking-widest mb-2">Estimated Net Worth</p>
+                    <h3 id="valDisplay" class="text-4xl md:text-6xl font-head text-zenith-text">৳ 0.00</h3>
+                    <div class="w-12 h-1 bg-zenith-earth mx-auto mt-6"></div>
+                    <p class="text-xs text-gray-400 mt-6 leading-relaxed italic">Values are based on Q1 2026 average transaction data in Dhaka city.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6">
+        <div class="max-w-[1400px] mx-auto">
+            <h2 class="font-head text-4xl text-center mb-16">How do you wish to proceed?</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="option-card active p-10 border border-gray-100 rounded-[40px] text-center transition duration-500">
+                    <div class="w-16 h-16 bg-zenith-sand rounded-2xl flex items-center justify-center text-zenith-earth text-2xl mx-auto mb-8"><i class="fa-solid fa-hand-holding-dollar"></i></div>
+                    <h4 class="font-head text-2xl mb-4">Direct Cash Sale</h4>
+                    <p class="text-sm text-gray-500 leading-loose mb-8">Immediate liquidity. We connect you with verified HNI (High Net-worth) buyers from our private network.</p>
+                    <ul class="text-left space-y-3 mb-10 text-xs font-bold text-gray-400 uppercase tracking-widest">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-zenith-earth"></i> 30-Day Closing</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-zenith-earth"></i> Secure Pay Orders</li>
+                    </ul>
+                    <button class="text-xs font-bold text-zenith-earth uppercase tracking-widest border-b-2 border-zenith-earth pb-1">Start Process</button>
+                </div>
+                <div id="jv" class="option-card p-10 border border-gray-100 rounded-[40px] text-center transition duration-500 bg-zenith-sand/30">
+                    <div class="w-16 h-16 bg-white rounded-2xl flex items-center justify-center text-zenith-earth text-2xl mx-auto mb-8"><i class="fa-solid fa-building-circle-check"></i></div>
+                    <h4 class="font-head text-2xl mb-4">Joint Venture</h4>
+                    <p class="text-sm text-gray-500 leading-loose mb-8">For landowners. You provide the land; our A-grade developers build the legacy. Share the apartments.</p>
+                    <ul class="text-left space-y-3 mb-10 text-xs font-bold text-gray-400 uppercase tracking-widest">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-zenith-earth"></i> 50:50 Sharing Ratio</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-zenith-earth"></i> High Signing Money</li>
+                    </ul>
+                    <button class="text-xs font-bold text-zenith-text uppercase tracking-widest border-b-2 border-zenith-text pb-1">Request Proposal</button>
+                </div>
+                <div class="option-card p-10 border border-gray-100 rounded-[40px] text-center transition duration-500">
+                    <div class="w-16 h-16 bg-zenith-sand rounded-2xl flex items-center justify-center text-zenith-earth text-2xl mx-auto mb-8"><i class="fa-solid fa-key"></i></div>
+                    <h4 class="font-head text-2xl mb-4">Corporate Lease</h4>
+                    <p class="text-sm text-gray-500 leading-loose mb-8">Long-term passive income. We manage full commercial floors or residential blocks for MNCs and Embassies.</p>
+                    <ul class="text-left space-y-3 mb-10 text-xs font-bold text-gray-400 uppercase tracking-widest">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-zenith-earth"></i> 5-10 Year Contracts</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-zenith-earth"></i> Automated Collection</li>
+                    </ul>
+                    <button class="text-xs font-bold text-zenith-earth uppercase tracking-widest border-b-2 border-zenith-earth pb-1">List for Lease</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="py-24 px-6 bg-zenith-text text-white rounded-t-[100px] -mt-12">
+        <div class="max-w-[1200px] mx-auto grid lg:grid-cols-2 gap-20 items-center">
+            <div>
+                <h2 class="font-head text-5xl mb-8">The Landowner's <br> Advantage.</h2>
+                <p class="text-gray-400 leading-relaxed mb-10">Don't sell your ancestral land for a one-time payment. A Joint Venture (JV) with Zenith ensures you own 50% of the newly constructed apartments, creating generational wealth.</p>
+                
+                <div class="space-y-8">
+                    <div class="flex gap-6">
+                        <span class="text-3xl font-head text-zenith-earth">01.</span>
+                        <div><h5 class="font-bold text-lg mb-1">Legal Safeguard</h5><p class="text-sm text-gray-500">We draft irrevocable Power of Attorney (PoA) with strict completion clauses.</p></div>
+                    </div>
+                    <div class="flex gap-6">
+                        <span class="text-3xl font-head text-zenith-earth">02.</span>
+                        <div><h5 class="font-bold text-lg mb-1">Ratio Optimization</h5><p class="text-sm text-gray-500">We negotiate the highest possible floor area ratio (FAR) for your plot.</p></div>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-white/5 p-12 rounded-[50px] border border-white/10 text-center">
+                <h4 class="font-head text-2xl mb-8">JV Ratio Estimator</h4>
+                <div class="space-y-6 mb-10 text-left">
+                    <div>
+                        <label class="text-[10px] font-bold text-gray-500 uppercase tracking-widest block mb-2">Plot Size (Katha)</label>
+                        <input type="number" id="plotSize" placeholder="e.g. 5" class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white outline-none focus:border-zenith-earth">
+                    </div>
+                    <button onclick="estimateJV()" class="w-full bg-zenith-earth text-white font-bold py-4 rounded-xl">Calculate Shares</button>
+                </div>
+                <div id="jvResult" class="hidden">
+                    <p class="text-xs text-gray-500 uppercase mb-2">Potential Ownership</p>
+                    <p class="text-4xl font-head text-zenith-earth" id="aptCount">6-8 Apartments</p>
+                    <p class="text-[10px] text-gray-400 mt-4">+ Signing Money of ৳ 2Cr - 5Cr</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 bg-zenith-white">
+        <div class="max-w-[1000px] mx-auto">
+            <h2 class="font-head text-4xl text-center mb-4">Required Documents</h2>
+            <p class="text-center text-gray-500 mb-16">To ensure a swift sale, please have the following photocopies ready.</p>
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <div class="p-6 bg-zenith-sand rounded-3xl border border-gray-100 text-center">
+                    <i class="fa-solid fa-file-contract text-2xl text-zenith-earth mb-4"></i>
+                    <p class="text-[10px] font-bold uppercase text-zenith-text">Title Deed</p>
+                </div>
+                <div class="p-6 bg-zenith-sand rounded-3xl border border-gray-100 text-center">
+                    <i class="fa-solid fa-map text-2xl text-zenith-earth mb-4"></i>
+                    <p class="text-[10px] font-bold uppercase text-zenith-text">CS/RS Porcha</p>
+                </div>
+                <div class="p-6 bg-zenith-sand rounded-3xl border border-gray-100 text-center">
+                    <i class="fa-solid fa-stamp text-2xl text-zenith-earth mb-4"></i>
+                    <p class="text-[10px] font-bold uppercase text-zenith-text">Mutation</p>
+                </div>
+                <div class="p-6 bg-zenith-sand rounded-3xl border border-gray-100 text-center">
+                    <i class="fa-solid fa-receipt text-2xl text-zenith-earth mb-4"></i>
+                    <p class="text-[10px] font-bold uppercase text-zenith-text">Tax Receipt</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 bg-zenith-sand/50 border-y border-gray-100">
+        <div class="max-w-[1400px] mx-auto flex flex-col lg:flex-row items-center gap-16">
+            <div class="lg:w-1/2 h-[400px] w-full bg-white rounded-[50px] shadow-sm overflow-hidden relative border border-gray-200">
+                <iframe src="http://googleusercontent.com/maps.google.com/4" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" class="grayscale contrast-125 brightness-110"></iframe>
+            </div>
+            <div class="lg:w-1/2">
+                <h3 class="font-head text-4xl mb-8">Market Pulse.</h3>
+                <div class="space-y-6">
+                    <div>
+                        <div class="flex justify-between text-xs font-bold uppercase tracking-widest mb-2"><span>Gulshan (Hot)</span><span class="text-zenith-earth">+12% Demand</span></div>
+                        <div class="w-full h-1 bg-white rounded-full overflow-hidden"><div class="h-full bg-zenith-earth w-[95%]"></div></div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between text-xs font-bold uppercase tracking-widest mb-2"><span>Bashundhara</span><span class="text-zenith-earth">+8% Demand</span></div>
+                        <div class="w-full h-1 bg-white rounded-full overflow-hidden"><div class="h-full bg-zenith-earth w-[70%]"></div></div>
+                    </div>
+                </div>
+                <p class="mt-8 text-sm text-gray-500 leading-relaxed">Listing your property now in high-demand zones like Gulshan and Purbachal ensures maximum appreciation and faster closing times.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-white">
+        <div class="max-w-[800px] mx-auto text-center px-6">
+            <div class="w-20 h-20 bg-zenith-sand rounded-full flex items-center justify-center mx-auto mb-10 text-3xl text-zenith-earth"><i class="fa-solid fa-user-shield"></i></div>
+            <h2 class="font-head text-4xl mb-6">Confidentiality First.</h2>
+            <p class="text-lg text-gray-500 mb-10 leading-relaxed">We understand that high-value sales require discretion. Your NID and property deeds are kept in an encrypted digital vault, accessible only to our legal directors.</p>
+            <a href="#" class="text-sm font-bold border-b-2 border-zenith-earth pb-1 uppercase tracking-widest">Our Privacy Charter</a>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 bg-zenith-sand border-t border-gray-100">
+        <div class="max-w-[1200px] mx-auto">
+            <h2 class="font-head text-4xl text-center mb-16">The Path to Sale</h2>
+            <div class="grid md:grid-cols-4 gap-12 text-center relative">
+                <div class="hidden md:block absolute top-12 left-[15%] right-[15%] h-px bg-gray-200"></div>
+                
+                <div class="relative z-10">
+                    <div class="w-24 h-24 rounded-full bg-white border border-gray-100 flex items-center justify-center mx-auto mb-6 text-2xl font-head text-zenith-earth shadow-sm">01</div>
+                    <h5 class="font-bold mb-2">Valuation</h5>
+                    <p class="text-xs text-gray-500">Site visit and market audit.</p>
+                </div>
+                <div class="relative z-10">
+                    <div class="w-24 h-24 rounded-full bg-white border border-gray-100 flex items-center justify-center mx-auto mb-6 text-2xl font-head text-zenith-earth shadow-sm">02</div>
+                    <h5 class="font-bold mb-2">Marketing</h5>
+                    <p class="text-xs text-gray-500">Premium HDR photography.</p>
+                </div>
+                <div class="relative z-10">
+                    <div class="w-24 h-24 rounded-full bg-white border border-gray-100 flex items-center justify-center mx-auto mb-6 text-2xl font-head text-zenith-earth shadow-sm">03</div>
+                    <h5 class="font-bold mb-2">Vetting</h5>
+                    <p class="text-xs text-gray-500">Pre-screening potential buyers.</p>
+                </div>
+                <div class="relative z-10">
+                    <div class="w-24 h-24 rounded-full bg-zenith-earth border border-zenith-earth flex items-center justify-center mx-auto mb-6 text-2xl font-head text-white shadow-xl">04</div>
+                    <h5 class="font-bold mb-2">Closing</h5>
+                    <p class="text-xs text-gray-500 font-bold">Secure payment & handover.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 bg-white">
+        <div class="max-w-[1400px] mx-auto bg-zenith-text rounded-[60px] p-12 lg:p-24 flex flex-col lg:flex-row gap-20">
+            <div class="lg:w-1/3">
+                <h2 class="font-head text-5xl text-white mb-8">Start the <br> Conversation.</h2>
+                <p class="text-gray-400 leading-relaxed mb-10">Submit basic details. A senior director will contact you personally for a confidential consultation.</p>
+                <div class="flex items-center gap-4">
+                    <div class="w-12 h-12 bg-white/10 rounded-xl flex items-center justify-center text-white"><i class="fa-solid fa-phone"></i></div>
+                    <p class="text-white font-bold">+880 1700 000 000</p>
+                </div>
+            </div>
+            <div class="lg:w-2/3">
+                <form class="grid md:grid-cols-2 gap-8">
+                    <input type="text" placeholder="Full Name" class="bg-white/5 border border-white/10 rounded-2xl px-6 py-5 text-white outline-none focus:border-zenith-earth transition">
+                    <input type="text" placeholder="Phone Number" class="bg-white/5 border border-white/10 rounded-2xl px-6 py-5 text-white outline-none focus:border-zenith-earth transition">
+                    <select class="md:col-span-2 bg-white/5 border border-white/10 rounded-2xl px-6 py-5 text-gray-400 outline-none focus:border-zenith-earth transition">
+                        <option>Direct Cash Sale</option>
+                        <option>Joint Venture Proposal</option>
+                        <option>Lease Management</option>
+                    </select>
+                    <textarea placeholder="Tell us about the property (Size, Location...)" rows="4" class="md:col-span-2 bg-white/5 border border-white/10 rounded-2xl px-6 py-5 text-white outline-none focus:border-zenith-earth transition"></textarea>
+                    <button class="md:col-span-2 bg-zenith-earth text-white font-bold py-5 rounded-2xl hover:bg-zenith-clay transition shadow-2xl">Submit Confidential Inquiry</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 bg-white">
+        <div class="max-w-[1200px] mx-auto text-center">
+            <h2 class="font-head text-4xl mb-12">Your Advisory Team</h2>
+            <div class="grid md:grid-cols-3 gap-12">
+                <div>
+                    <img src="https://randomuser.me/api/portraits/men/45.jpg" class="w-24 h-24 rounded-full mx-auto mb-6 grayscale shadow-lg">
+                    <h5 class="font-bold text-lg">Hasan Mahmood</h5>
+                    <p class="text-xs text-gray-400 uppercase font-bold tracking-widest mt-2">Valuation Specialist</p>
+                </div>
+                <div>
+                    <img src="https://randomuser.me/api/portraits/women/32.jpg" class="w-24 h-24 rounded-full mx-auto mb-6 grayscale shadow-lg">
+                    <h5 class="font-bold text-lg">Farzana Ahmed</h5>
+                    <p class="text-xs text-gray-400 uppercase font-bold tracking-widest mt-2">JV Negotiator</p>
+                </div>
+                <div>
+                    <img src="https://randomuser.me/api/portraits/men/12.jpg" class="w-24 h-24 rounded-full mx-auto mb-6 grayscale shadow-lg">
+                    <h5 class="font-bold text-lg">Adv. S. Rahman</h5>
+                    <p class="text-xs text-gray-400 uppercase font-bold tracking-widest mt-2">Legal Director</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-zenith-sand pt-24 pb-12 border-t border-gray-100">
+        <div class="max-w-[1400px] mx-auto px-6 text-center">
+            <a href="#" class="font-head text-4xl text-zenith-earth mb-8 block">Zenith.</a>
+            <div class="flex flex-wrap justify-center gap-12 mb-12 text-sm font-semibold text-gray-400 uppercase tracking-widest">
+                <a href="listings.html">Buy</a>
+                <a href="sell-land.html" class="text-zenith-earth">Sell</a>
+                <a href="legal-safety.html">Verify</a>
+                <a href="contact.html">Visit</a>
+            </div>
+            <p class="text-xs text-gray-400 uppercase tracking-[0.4em]">© 2026 Zenith Estates Ltd. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // 1. Valuation Calculator
+        function calculateValue() {
+            const rate = document.getElementById('locRate').value;
+            const size = document.getElementById('sizeInput').value;
+            const type = document.getElementById('assetType').value;
+            const display = document.getElementById('valDisplay');
+
+            if(size > 0) {
+                let total = 0;
+                if(type === 'apt') {
+                    total = rate * size;
+                } else {
+                    // Land logic: rate is sft, land per katha is ~720 sft. 
+                    // Usually land is 4-5x more expensive than apt per sft.
+                    total = (rate * 4) * (size * 720);
+                }
+                const cr = (total / 10000000).toFixed(2);
+                display.innerText = "৳ " + cr + " Cr";
+            }
+        }
+
+        function updateUnits() {
+            const type = document.getElementById('assetType').value;
+            const label = document.getElementById('unitLabel');
+            label.innerText = (type === 'apt') ? 'Size (Sft)' : 'Size (Katha)';
+        }
+
+        // 2. JV Estimator
+        function estimateJV() {
+            const katha = document.getElementById('plotSize').value;
+            const result = document.getElementById('jvResult');
+            const count = document.getElementById('aptCount');
+
+            if(katha >= 2) {
+                result.classList.remove('hidden');
+                // Roughly 1.5 - 2 apts per katha for owner share
+                const share = Math.floor(katha * 1.5);
+                count.innerText = share + " - " + (share + 2) + " Apartments";
+            } else {
+                alert("Minimum 2 Katha needed for Joint Venture.");
+            }
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Our Private Office | Zenith Estates</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        zenith: {
+                            white: '#fcfcfc',
+                            sand: '#f5f2ed',
+                            earth: '#c2410c',
+                            clay: '#7c2d12',
+                            slate: '#334155',
+                            text: '#1e293b',
+                            border: '#e2e8f0'
+                        }
+                    },
+                    fontFamily: {
+                        head: ['"DM Serif Display"', 'serif'],
+                        body: ['"Plus Jakarta Sans"', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .slot-btn.selected { background-color: #c2410c; color: white; border-color: #c2410c; }
+        .branch-card.active { border-left: 4px solid #c2410c; background-color: #f5f2ed; }
+        .map-light { filter: grayscale(0.5) contrast(1.1) brightness(1.1); }
+    </style>
+</head>
+<body class="bg-zenith-white text-zenith-text font-body antialiased">
+
+    <nav id="navbar" class="fixed w-full z-50 py-4 transition-all duration-300 border-b border-gray-100 bg-white/90 backdrop-blur-md">
+        <div class="max-w-[1400px] mx-auto px-6 flex justify-between items-center">
+            <a href="index.html" class="font-head text-3xl font-bold text-zenith-earth">Zenith.</a>
+            <ul class="hidden lg:flex items-center gap-10 text-sm font-semibold uppercase tracking-widest text-zenith-text">
+                <li><a href="index.html" class="hover:text-zenith-earth transition">Home</a></li>
+                <li><a href="listings.html" class="hover:text-zenith-earth transition">Buy</a></li>
+                <li><a href="new-projects.html" class="hover:text-zenith-earth transition">Projects</a></li>
+                <li><a href="sell-land.html" class="hover:text-zenith-earth transition">Sell</a></li>
+                <li><a href="loan-center.html" class="hover:text-zenith-earth transition">Finance</a></li>
+                <li><a href="legal-safety.html" class="hover:text-zenith-earth transition">Legal</a></li>
+                <li><a href="contact.html" class="text-zenith-earth border-b-2 border-zenith-earth pb-1">Contact</a></li>
+            </ul>
+            <div class="flex items-center gap-6">
+                <a href="tel:+8801711000000" class="hidden md:block text-sm font-bold border-b border-zenith-text">+880 1711-000000</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="pt-44 pb-20 px-6 bg-white border-b border-gray-100">
+        <div class="max-w-4xl mx-auto text-center">
+            <span class="text-zenith-earth text-[10px] font-bold uppercase tracking-[0.5em] mb-6 block">Private Office</span>
+            <h1 class="font-head text-5xl md:text-7xl text-zenith-text mb-8">Personalized <br> <span class="italic text-zenith-earth">Advocacy.</span></h1>
+            <p class="text-lg text-gray-500 max-w-xl mx-auto">From virtual tours to legal walkthroughs, our advisors are here to ensure your real estate journey is seamless.</p>
+        </div>
+    </header>
+
+    <section class="py-16 px-6 bg-zenith-sand/30 -mt-10 relative z-10">
+        <div class="max-w-[1200px] mx-auto grid md:grid-cols-3 gap-8">
+            <div class="bg-white p-10 rounded-[40px] border border-gray-100 shadow-sm hover:shadow-xl transition duration-500 text-center">
+                <i class="fa-solid fa-house-chimney-window text-2xl text-zenith-earth mb-6"></i>
+                <h4 class="font-head text-2xl mb-2">Residential Sales</h4>
+                <p class="text-sm text-gray-400 mb-6">Buying or selling a home.</p>
+                <p class="font-bold text-zenith-text">sales@zenith.bd</p>
+            </div>
+            <div class="bg-white p-10 rounded-[40px] border border-gray-100 shadow-sm hover:shadow-xl transition duration-500 text-center">
+                <i class="fa-solid fa-briefcase text-2xl text-zenith-earth mb-6"></i>
+                <h4 class="font-head text-2xl mb-2">Corporate Assets</h4>
+                <p class="text-sm text-gray-400 mb-6">Commercial & Land development.</p>
+                <p class="font-bold text-zenith-text">asset@zenith.bd</p>
+            </div>
+            <div class="bg-white p-10 rounded-[40px] border border-gray-100 shadow-sm hover:shadow-xl transition duration-500 text-center">
+                <i class="fa-solid fa-scale-balanced text-2xl text-zenith-earth mb-6"></i>
+                <h4 class="font-head text-2xl mb-2">Legal Concierge</h4>
+                <p class="text-sm text-gray-400 mb-6">Title search & Vetting.</p>
+                <p class="font-bold text-zenith-text">legal@zenith.bd</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 bg-white">
+        <div class="max-w-[1400px] mx-auto bg-zenith-sand rounded-[60px] border border-gray-100 overflow-hidden flex flex-col lg:flex-row shadow-2xl shadow-gray-200">
+            
+            <div class="lg:w-1/2 p-12 lg:p-24 relative overflow-hidden">
+                <div class="absolute -top-10 -right-10 w-64 h-64 bg-zenith-earth/5 rounded-full blur-3xl"></div>
+                <h2 class="font-head text-5xl text-zenith-text mb-8">Send an <br> Inquiry.</h2>
+                <p class="text-gray-500 leading-relaxed mb-12">Submit your requirements and an advisor specialized in your target area will contact you within 4 hours.</p>
+                
+                <div class="space-y-6">
+                    <div class="flex items-center gap-4">
+                        <div class="w-10 h-10 rounded-full bg-white flex items-center justify-center text-zenith-earth shadow-sm"><i class="fa-solid fa-phone-volume"></i></div>
+                        <p class="font-bold">+880 1711 000 000</p>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <div class="w-10 h-10 rounded-full bg-white flex items-center justify-center text-zenith-earth shadow-sm"><i class="fa-solid fa-location-dot"></i></div>
+                        <p class="font-bold">Gulshan Avenue, Dhaka</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="lg:w-1/2 bg-white p-12 lg:p-24 relative">
+                <div id="successMsg" class="hidden absolute inset-0 bg-white z-20 flex-col items-center justify-center text-center p-12">
+                    <div class="w-20 h-20 bg-green-50 text-green-500 rounded-full flex items-center justify-center text-3xl mb-6"><i class="fa-solid fa-check"></i></div>
+                    <h3 class="font-head text-3xl text-zenith-text mb-4">Request Received</h3>
+                    <p class="text-gray-400 mb-8">Your private advisor has been notified.</p>
+                    <button onclick="location.reload()" class="text-xs font-bold text-zenith-earth uppercase tracking-widest border-b-2 border-zenith-earth pb-1">Send Another</button>
+                </div>
+
+                <form onsubmit="handleInquiry(event)" class="space-y-6">
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <input type="text" placeholder="Full Name" required class="w-full bg-zenith-sand border-none rounded-xl px-6 py-5 text-sm focus:ring-1 focus:ring-zenith-earth outline-none">
+                        <input type="tel" placeholder="Phone Number" required class="w-full bg-zenith-sand border-none rounded-xl px-6 py-5 text-sm focus:ring-1 focus:ring-zenith-earth outline-none">
+                    </div>
+                    <select class="w-full bg-zenith-sand border-none rounded-xl px-6 py-5 text-gray-400 text-sm focus:ring-1 focus:ring-zenith-earth outline-none appearance-none">
+                        <option>Interested in: Buying Property</option>
+                        <option>Interested in: Selling/Listing</option>
+                        <option>Interested in: Legal Vetting</option>
+                        <option>Interested in: Interior Design</option>
+                    </select>
+                    <textarea placeholder="Tell us more about your needs..." rows="4" class="w-full bg-zenith-sand border-none rounded-xl px-6 py-5 text-sm focus:ring-1 focus:ring-zenith-earth outline-none resize-none"></textarea>
+                    <button type="submit" class="w-full bg-zenith-text text-white py-5 rounded-2xl font-bold hover:bg-zenith-earth transition shadow-xl">Connect with Advisor</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 bg-zenith-sand/20 border-y border-gray-100">
+        <div class="max-w-[1000px] mx-auto text-center">
+            <h2 class="font-head text-4xl mb-6">Visit Our Experience Center</h2>
+            <p class="text-gray-500 mb-12">Select a date and time slot for a private consultation in our Gulshan office.</p>
+            
+            <div class="bg-white p-10 rounded-[50px] border border-gray-100 shadow-sm">
+                <div class="flex justify-center gap-4 mb-10 overflow-x-auto pb-2">
+                    <button class="px-8 py-4 rounded-2xl border border-zenith-earth bg-zenith-sand text-zenith-earth font-bold">
+                        <span class="block text-[10px] uppercase opacity-60">Today</span>
+                        <span class="block text-xl">30 JAN</span>
+                    </button>
+                    <button class="px-8 py-4 rounded-2xl border border-gray-100 hover:border-zenith-earth transition">
+                        <span class="block text-[10px] uppercase opacity-60">Sat</span>
+                        <span class="block text-xl">31 JAN</span>
+                    </button>
+                    <button class="px-8 py-4 rounded-2xl border border-gray-100 hover:border-zenith-earth transition">
+                        <span class="block text-[10px] uppercase opacity-60">Sun</span>
+                        <span class="block text-xl">01 FEB</span>
+                    </button>
+                </div>
+
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                    <button onclick="selectSlot(this)" class="slot-btn py-4 border border-gray-100 rounded-xl text-xs font-bold uppercase tracking-widest text-gray-400 hover:border-zenith-earth transition">10:00 AM</button>
+                    <button onclick="selectSlot(this)" class="slot-btn py-4 border border-gray-100 rounded-xl text-xs font-bold uppercase tracking-widest text-gray-400 hover:border-zenith-earth transition">11:30 AM</button>
+                    <button onclick="selectSlot(this)" class="slot-btn py-4 border border-gray-100 rounded-xl text-xs font-bold uppercase tracking-widest text-gray-400 hover:border-zenith-earth transition">02:00 PM</button>
+                    <button class="py-4 bg-gray-50 border border-transparent rounded-xl text-[10px] font-bold uppercase tracking-widest text-gray-300 cursor-not-allowed line-through">Booked</button>
+                    <button onclick="selectSlot(this)" class="slot-btn py-4 border border-gray-100 rounded-xl text-xs font-bold uppercase tracking-widest text-gray-400 hover:border-zenith-earth transition">04:30 PM</button>
+                    <button onclick="selectSlot(this)" class="slot-btn py-4 border border-gray-100 rounded-xl text-xs font-bold uppercase tracking-widest text-gray-400 hover:border-zenith-earth transition">06:00 PM</button>
+                    <button onclick="selectSlot(this)" class="slot-btn py-4 border border-gray-100 rounded-xl text-xs font-bold uppercase tracking-widest text-gray-400 hover:border-zenith-earth transition">07:30 PM</button>
+                    <button onclick="selectSlot(this)" class="slot-btn py-4 border border-gray-100 rounded-xl text-xs font-bold uppercase tracking-widest text-gray-400 hover:border-zenith-earth transition">08:00 PM</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 bg-white">
+        <div class="max-w-[1200px] mx-auto grid lg:grid-cols-3 gap-12">
+            <div class="space-y-4">
+                <h3 class="font-head text-3xl mb-8">Our Presence</h3>
+                <div onclick="setBranch('dhaka')" id="branch-dhaka" class="branch-card active p-6 border border-gray-100 rounded-2xl cursor-pointer transition">
+                    <h5 class="font-bold text-lg">Dhaka Headquarters</h5>
+                    <p class="text-xs text-gray-400 mt-1">Gulshan 1, Dhaka 1212</p>
+                </div>
+                <div onclick="setBranch('ctg')" id="branch-ctg" class="branch-card p-6 border border-gray-100 rounded-2xl cursor-pointer transition">
+                    <h5 class="font-bold text-lg">Chittagong Office</h5>
+                    <p class="text-xs text-gray-400 mt-1">Agrabad C/A, Chittagong</p>
+                </div>
+                <div onclick="setBranch('syl')" id="branch-syl" class="branch-card p-6 border border-gray-100 rounded-2xl cursor-pointer transition">
+                    <h5 class="font-bold text-lg">Sylhet Liaison</h5>
+                    <p class="text-xs text-gray-400 mt-1">Uposhohor, Sylhet</p>
+                </div>
+            </div>
+            
+            <div class="lg:col-span-2 h-[450px] rounded-[50px] border border-gray-100 overflow-hidden relative shadow-inner">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3651.055660233478!2d90.4125!3d23.7956!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755c7a0f4b63879%3A0xa2e29367255d6b41!2sGulshan%201%2C%20Dhaka!5e0!3m2!1sen!2sbd!4v1600000000000!5m2!1sen!2sbd" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" class="map-light opacity-80"></iframe>
+                <div class="absolute bottom-8 left-8 bg-white/90 backdrop-blur-md p-6 rounded-3xl border border-white shadow-xl max-w-xs">
+                    <h4 id="mapBranchTitle" class="font-bold text-zenith-text">Dhaka Headquarters</h4>
+                    <p id="mapBranchAddr" class="text-xs text-gray-400 mt-2 leading-relaxed italic">Level 10, Crystal Tower, Gulshan 1 Avenue, Dhaka-1212, Bangladesh.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 bg-zenith-sand/50 border-y border-gray-100">
+        <div class="max-w-[800px] mx-auto">
+            <h2 class="font-head text-4xl text-center mb-12">Support FAQ</h2>
+            <div class="space-y-4">
+                <details class="group bg-white p-6 rounded-3xl border border-gray-100 cursor-pointer">
+                    <summary class="flex justify-between items-center font-bold text-zenith-text">Are site visits free? <i class="fa-solid fa-plus text-zenith-earth transition group-open:rotate-45"></i></summary>
+                    <p class="text-sm text-gray-500 mt-4 leading-relaxed">Yes, Zenith Estates provides complimentary private transportation from our HQ to any listing site within Dhaka and Purbachal for our registered clients.</p>
+                </details>
+                <details class="group bg-white p-6 rounded-3xl border border-gray-100 cursor-pointer">
+                    <summary class="flex justify-between items-center font-bold text-zenith-text">Do you assist Non-Resident Bangladeshis (NRBs)? <i class="fa-solid fa-plus text-zenith-earth transition group-open:rotate-45"></i></summary>
+                    <p class="text-sm text-gray-500 mt-4 leading-relaxed">Absolutely. We have a dedicated NRB desk to manage remote title searches, power of attorney (PoA) vetting, and digital handovers via secure channels.</p>
+                </details>
+                <details class="group bg-white p-6 rounded-3xl border border-gray-100 cursor-pointer">
+                    <summary class="flex justify-between items-center font-bold text-zenith-text">What are your sales commission rates? <i class="fa-solid fa-plus text-zenith-earth transition group-open:rotate-45"></i></summary>
+                    <p class="text-sm text-gray-500 mt-4 leading-relaxed">For secondary market sales, we charge a standard 2% success fee. For primary market (new projects), there is zero commission for the buyer.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 px-6 bg-white text-center">
+        <p class="text-[10px] font-bold text-gray-400 uppercase tracking-[0.4em] mb-10">Follow the Zenith Journey</p>
+        <div class="flex justify-center gap-10">
+            <a href="#" class="w-16 h-16 rounded-full border border-gray-100 flex items-center justify-center text-2xl text-gray-400 hover:text-zenith-earth hover:border-zenith-earth transition duration-500"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="w-16 h-16 rounded-full border border-gray-100 flex items-center justify-center text-2xl text-gray-400 hover:text-zenith-earth hover:border-zenith-earth transition duration-500"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="w-16 h-16 rounded-full border border-gray-100 flex items-center justify-center text-2xl text-gray-400 hover:text-zenith-earth hover:border-zenith-earth transition duration-500"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+    </section>
+
+    <div class="fixed bottom-8 right-8 z-[100]">
+        <a href="https://wa.me/8801711000000" class="w-16 h-16 bg-green-500 text-white rounded-full flex items-center justify-center text-3xl shadow-2xl hover:scale-110 transition duration-300 group relative">
+            <i class="fa-brands fa-whatsapp"></i>
+            <span class="absolute right-full mr-4 bg-white text-zenith-text text-[10px] font-bold px-3 py-2 rounded-lg shadow-xl opacity-0 group-hover:opacity-100 transition whitespace-nowrap">Chat with Private Office</span>
+        </a>
+    </div>
+
+    <footer class="bg-zenith-sand pt-24 pb-12 border-t border-gray-100">
+        <div class="max-w-[1400px] mx-auto px-6 text-center">
+            <a href="#" class="font-head text-4xl text-zenith-earth mb-8 block">Zenith.</a>
+            <div class="flex flex-wrap justify-center gap-12 mb-12 text-sm font-semibold text-gray-400 uppercase tracking-widest">
+                <a href="listings.html" class="hover:text-zenith-earth transition">Buy</a>
+                <a href="new-projects.html" class="hover:text-zenith-earth transition">Projects</a>
+                <a href="sell-land.html" class="hover:text-zenith-earth transition">Sell</a>
+                <a href="loan-center.html" class="hover:text-zenith-earth transition">Finance</a>
+                <a href="legal-safety.html" class="hover:text-zenith-earth transition">Legal</a>
+                <a href="blog.html" class="hover:text-zenith-earth transition">Insights</a>
+            </div>
+            <p class="text-xs text-gray-400 uppercase tracking-[0.4em] mb-4">© 2026 Zenith Estates Ltd. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // 1. Inquiry Form Simulation
+        function handleInquiry(e) {
+            e.preventDefault();
+            const btn = e.target.querySelector('button');
+            btn.innerText = "Transmitting...";
+            btn.classList.add('opacity-50', 'pointer-events-none');
+            
+            setTimeout(() => {
+                document.getElementById('successMsg').classList.remove('hidden');
+                document.getElementById('successMsg').classList.add('flex');
+            }, 1500);
+        }
+
+        // 2. Slot Selection
+        function selectSlot(btn) {
+            document.querySelectorAll('.slot-btn').forEach(el => el.classList.remove('selected'));
+            btn.classList.add('selected');
+        }
+
+        // 3. Branch Navigator
+        const branchData = {
+            dhaka: { title: "Dhaka Headquarters", addr: "Level 10, Crystal Tower, Gulshan 1 Avenue, Dhaka-1212." },
+            ctg: { title: "Chittagong Regional", addr: "Suite 4B, Agrabad Financial Center, Chittagong." },
+            syl: { title: "Sylhet Liaison", addr: "Rose View Complex, Uposhohor, Sylhet." }
+        };
+
+        function setBranch(id) {
+            document.querySelectorAll('.branch-card').forEach(el => el.classList.remove('active'));
+            document.getElementById('branch-' + id).classList.add('active');
+            
+            document.getElementById('mapBranchTitle').innerText = branchData[id].title;
+            document.getElementById('mapBranchAddr').innerText = branchData[id].addr;
+        }
+    </script>
+</body>
+</html>

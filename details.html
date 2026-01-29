@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terracotta Waterfront | Zenith Estates</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        zenith: {
+                            white: '#fcfcfc',
+                            sand: '#f5f2ed',
+                            earth: '#c2410c',
+                            clay: '#7c2d12',
+                            slate: '#334155',
+                            text: '#1e293b',
+                            border: '#e2e8f0'
+                        }
+                    },
+                    fontFamily: {
+                        head: ['"DM Serif Display"', 'serif'],
+                        body: ['"Plus Jakarta Sans"', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .image-zoom-container { overflow: hidden; border-radius: 2rem; }
+        .image-zoom-container img { transition: transform 0.8s ease; }
+        .image-zoom-container:hover img { transform: scale(1.1); }
+        .sticky-side { top: 120px; }
+        .action-bar-mobile { box-shadow: 0 -10px 30px rgba(0,0,0,0.05); }
+    </style>
+</head>
+<body class="bg-zenith-white text-zenith-text font-body antialiased">
+
+    <nav id="navbar" class="fixed w-full z-50 py-4 transition-all duration-300 border-b border-gray-100 bg-white/90 backdrop-blur-md">
+        <div class="max-w-[1400px] mx-auto px-6 flex justify-between items-center">
+            <a href="index.html" class="font-head text-3xl font-bold text-zenith-earth">Zenith.</a>
+            <div class="flex items-center gap-8">
+                <a href="listings.html" class="text-sm font-bold text-gray-400 hover:text-zenith-earth transition flex items-center gap-2">
+                    <i class="fa-solid fa-arrow-left"></i> Back to Market
+                </a>
+                <button class="hidden md:block bg-zenith-earth text-white px-6 py-2 rounded-full font-bold text-xs uppercase tracking-widest hover:bg-zenith-clay transition">Book Viewing</button>
+            </div>
+        </div>
+    </nav>
+
+    <header class="pt-24 px-6 bg-white">
+        <div class="max-w-[1400px] mx-auto">
+            <div class="image-zoom-container relative h-[70vh]">
+                <img id="mainDisplay" src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=2000" class="w-full h-full object-cover">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent"></div>
+                <div class="absolute bottom-10 left-10 text-white">
+                    <span class="bg-white/20 backdrop-blur-md px-4 py-1 rounded-full text-[10px] font-bold uppercase tracking-[0.2em] border border-white/30 mb-4 inline-block">Ref: ZE-1029</span>
+                    <h1 class="font-head text-5xl md:text-7xl">Terracotta Waterfront</h1>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="py-10 px-6 border-b border-gray-100">
+        <div class="max-w-[1400px] mx-auto grid grid-cols-2 md:grid-cols-4 gap-8">
+            <div class="flex items-center gap-4">
+                <div class="w-12 h-12 rounded-2xl bg-zenith-sand flex items-center justify-center text-zenith-earth text-xl"><i class="fa-solid fa-bed"></i></div>
+                <div><p class="font-bold text-lg">5</p><p class="text-[10px] text-gray-400 uppercase font-bold tracking-widest">Suites</p></div>
+            </div>
+            <div class="flex items-center gap-4">
+                <div class="w-12 h-12 rounded-2xl bg-zenith-sand flex items-center justify-center text-zenith-earth text-xl"><i class="fa-solid fa-bath"></i></div>
+                <div><p class="font-bold text-lg">6</p><p class="text-[10px] text-gray-400 uppercase font-bold tracking-widest">Baths</p></div>
+            </div>
+            <div class="flex items-center gap-4">
+                <div class="w-12 h-12 rounded-2xl bg-zenith-sand flex items-center justify-center text-zenith-earth text-xl"><i class="fa-solid fa-ruler-combined"></i></div>
+                <div><p class="font-bold text-lg">5,200</p><p class="text-[10px] text-gray-400 uppercase font-bold tracking-widest">Sq Ft</p></div>
+            </div>
+            <div class="flex items-center gap-4">
+                <div class="w-12 h-12 rounded-2xl bg-zenith-sand flex items-center justify-center text-zenith-earth text-xl"><i class="fa-solid fa-car"></i></div>
+                <div><p class="font-bold text-lg">3</p><p class="text-[10px] text-gray-400 uppercase font-bold tracking-widest">Parking</p></div>
+            </div>
+        </div>
+    </section>
+
+    <div class="max-w-[1400px] mx-auto px-6 py-16 grid lg:grid-cols-12 gap-16">
+        
+        <div class="lg:col-span-8 space-y-16">
+            
+            <div class="max-w-2xl">
+                <h2 class="font-head text-4xl text-zenith-text mb-8">A Masterpiece of Light <br> and Material.</h2>
+                <p class="text-lg text-gray-500 leading-relaxed mb-6">
+                    Located in the heart of the Baridhara Diplomatic Zone, this waterfront triplex redefines what it means to live in the tropics. The design utilizes locally crafted terracotta tiles, exposed concrete, and floor-to-ceiling glass to blur the line between the interior and the lush lakefront surroundings.
+                </p>
+                <p class="text-lg text-gray-500 leading-relaxed">
+                    The estate features a 40-foot private internal courtyard, a separate service quarters with its own entrance, and a rooftop deck engineered for sunset viewing.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="rounded-3xl overflow-hidden h-96 shadow-lg">
+                    <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=600" class="w-full h-full object-cover">
+                </div>
+                <div class="rounded-3xl overflow-hidden h-96 shadow-lg mt-12">
+                    <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=600" class="w-full h-full object-cover">
+                </div>
+            </div>
+
+            <div class="bg-zenith-sand/50 rounded-[40px] p-12 border border-gray-100">
+                <h3 class="font-head text-2xl mb-8 border-b border-gray-200 pb-4">Standard of Living</h3>
+                <div class="grid grid-cols-2 md:grid-cols-3 gap-y-8 gap-x-12">
+                    <div class="flex items-center gap-3 font-semibold text-sm">
+                        <i class="fa-solid fa-water-ladder text-zenith-earth"></i> Infinity Pool
+                    </div>
+                    <div class="flex items-center gap-3 font-semibold text-sm">
+                        <i class="fa-solid fa-bolt-lightning text-zenith-earth"></i> 100% Solar Backup
+                    </div>
+                    <div class="flex items-center gap-3 font-semibold text-sm">
+                        <i class="fa-solid fa-fire text-zenith-earth"></i> Titas Gas (Active)
+                    </div>
+                    <div class="flex items-center gap-3 font-semibold text-sm">
+                        <i class="fa-solid fa-shield-halved text-zenith-earth"></i> Triple Layer Security
+                    </div>
+                    <div class="flex items-center gap-3 font-semibold text-sm">
+                        <i class="fa-solid fa-elevator text-zenith-earth"></i> Private internal lift
+                    </div>
+                    <div class="flex items-center gap-3 font-semibold text-sm">
+                        <i class="fa-solid fa-wind text-zenith-earth"></i> VRF Central AC
+                    </div>
+                </div>
+            </div>
+
+            <div>
+                <h3 class="font-head text-2xl mb-8">Cinematic Experience</h3>
+                <div class="aspect-video rounded-[40px] overflow-hidden relative group cursor-pointer border border-gray-100 shadow-2xl">
+                    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=1200" class="w-full h-full object-cover opacity-80 group-hover:scale-105 transition duration-1000">
+                    <div class="absolute inset-0 flex items-center justify-center">
+                        <div class="w-20 h-20 bg-white rounded-full flex items-center justify-center text-zenith-earth text-2xl shadow-xl transform group-hover:scale-110 transition"><i class="fa-solid fa-play ml-1"></i></div>
+                    </div>
+                </div>
+            </div>
+
+            <div>
+                <div class="flex justify-between items-end mb-8">
+                    <h3 class="font-head text-2xl">The Neighborhood</h3>
+                    <p class="text-sm text-zenith-earth font-bold uppercase tracking-widest"><i class="fa-solid fa-location-arrow mr-2"></i> Baridhara, Dhaka</p>
+                </div>
+                <div class="h-96 rounded-[40px] overflow-hidden border border-gray-100 shadow-sm relative">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14602.254272231177!2d90.400799!3d23.798555!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755c7098bbf7e25%3A0xf629737198a22026!2sGulshan%2C%20Dhaka!5e0!3m2!1sen!2sbd!4v1700000000000!5m2!1sen!2sbd" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" class="grayscale contrast-75"></iframe>
+                </div>
+            </div>
+
+        </div>
+
+        <aside class="lg:col-span-4 space-y-10">
+            
+            <div class="bg-white border border-gray-100 rounded-[40px] p-10 shadow-2xl shadow-gray-200/50 sticky-side sticky">
+                <div class="mb-8">
+                    <p class="text-xs font-bold text-gray-400 uppercase tracking-[0.3em] mb-2">Private Collection</p>
+                    <h4 class="font-head text-4xl text-zenith-text">৳ 12.5 Crore</h4>
+                    <p class="text-sm text-zenith-earth font-bold mt-2">Verified Title • Negotiable</p>
+                </div>
+
+                <div class="flex items-center gap-4 p-4 bg-zenith-sand/50 rounded-2xl mb-8">
+                    <img src="https://randomuser.me/api/portraits/women/44.jpg" class="w-14 h-14 rounded-full border-2 border-white shadow-sm">
+                    <div>
+                        <p class="font-bold text-sm">Zareen Ahmed</p>
+                        <p class="text-xs text-gray-400 uppercase font-bold tracking-widest">Senior Partner</p>
+                    </div>
+                </div>
+
+                <form class="space-y-4 mb-6">
+                    <input type="text" placeholder="Your Name" class="w-full bg-zenith-sand border-none rounded-xl px-4 py-4 text-sm focus:ring-1 focus:ring-zenith-earth outline-none">
+                    <input type="text" placeholder="Phone Number" class="w-full bg-zenith-sand border-none rounded-xl px-4 py-4 text-sm focus:ring-1 focus:ring-zenith-earth outline-none">
+                    <button class="w-full bg-zenith-text text-white py-4 rounded-xl font-bold hover:bg-zenith-earth transition shadow-xl shadow-gray-300">Request Private Viewing</button>
+                </form>
+                
+                <a href="#" class="flex items-center justify-center gap-2 w-full border border-gray-100 py-4 rounded-xl text-sm font-bold hover:bg-zenith-sand transition">
+                    <i class="fa-brands fa-whatsapp text-green-500"></i> Message on WhatsApp
+                </a>
+            </div>
+
+            <div class="bg-zenith-sand p-10 rounded-[40px]">
+                <h4 class="font-head text-xl mb-6">Estimate Financing</h4>
+                <div class="space-y-6">
+                    <div>
+                        <label class="text-[10px] font-bold uppercase text-gray-400 block mb-2">Down Payment (%)</label>
+                        <input type="range" id="downPerc" min="10" max="50" value="30" class="w-full h-1 bg-gray-200 rounded-lg appearance-none cursor-pointer" oninput="updateLoanCalc()">
+                        <div class="flex justify-between text-[11px] font-bold text-zenith-text mt-1"><span id="percDisplay">30%</span></div>
+                    </div>
+                    <div class="border-t border-gray-200 pt-6 text-center">
+                        <p class="text-[10px] uppercase font-bold text-gray-400 mb-1">Approx. Monthly EMI</p>
+                        <p class="text-3xl font-head text-zenith-earth" id="emiDisplay">৳ 8.5 Lac</p>
+                        <p class="text-[9px] text-gray-400 mt-2 italic">Based on 9% interest over 15 years.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-zenith-text text-white p-10 rounded-[40px] text-center relative overflow-hidden group cursor-pointer">
+                <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=400')] opacity-10 group-hover:scale-110 transition duration-1000"></div>
+                <div class="relative z-10">
+                    <i class="fa-solid fa-vr-cardboard text-4xl mb-4 text-zenith-earth"></i>
+                    <h4 class="font-head text-xl mb-2">Matterport 3D Tour</h4>
+                    <p class="text-xs text-gray-400 mb-6 leading-relaxed">Immerse yourself in the space from anywhere in the world.</p>
+                    <button class="text-[10px] font-bold uppercase tracking-widest border-b-2 border-zenith-earth pb-1 hover:text-zenith-earth transition">Start Walkthrough</button>
+                </div>
+            </div>
+
+        </aside>
+    </div>
+
+    <section class="py-24 px-6 bg-zenith-sand/20 border-t border-gray-100">
+        <div class="max-w-[1400px] mx-auto">
+            <h2 class="font-head text-4xl text-zenith-text mb-12">Comparable Residences</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-4 rounded-[30px] border border-gray-100 group cursor-pointer shadow-sm hover:shadow-xl transition">
+                    <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?q=80&w=600" class="rounded-[20px] h-48 w-full object-cover mb-6 grayscale group-hover:grayscale-0 transition duration-700">
+                    <h4 class="font-head text-xl text-zenith-text mb-2">Banani Garden Estate</h4>
+                    <p class="text-sm text-zenith-earth font-bold uppercase tracking-widest">৳ 10.5 Cr</p>
+                </div>
+                <div class="bg-white p-4 rounded-[30px] border border-gray-100 group cursor-pointer shadow-sm hover:shadow-xl transition">
+                    <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?q=80&w=600" class="rounded-[20px] h-48 w-full object-cover mb-6 grayscale group-hover:grayscale-0 transition duration-700">
+                    <h4 class="font-head text-xl text-zenith-text mb-2">The Glass Loft</h4>
+                    <p class="text-sm text-zenith-earth font-bold uppercase tracking-widest">৳ 9.2 Cr</p>
+                </div>
+                <div class="bg-white p-4 rounded-[30px] border border-gray-100 group cursor-pointer shadow-sm hover:shadow-xl transition">
+                    <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=600" class="rounded-[20px] h-48 w-full object-cover mb-6 grayscale group-hover:grayscale-0 transition duration-700">
+                    <h4 class="font-head text-xl text-zenith-text mb-2">Gulshan Lake Manor</h4>
+                    <p class="text-sm text-zenith-earth font-bold uppercase tracking-widest">৳ 15.0 Cr</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="md:hidden fixed bottom-0 left-0 w-full bg-white/95 backdrop-blur-xl border-t border-gray-100 p-4 flex gap-4 z-[60] action-bar-mobile">
+        <a href="tel:+8801700000000" class="flex-1 bg-zenith-sand text-zenith-text py-4 rounded-2xl flex items-center justify-center text-xl"><i class="fa-solid fa-phone"></i></a>
+        <a href="https://wa.me/8801700000000" class="flex-[3] bg-zenith-text text-white py-4 rounded-2xl flex items-center justify-center gap-2 font-bold text-sm"><i class="fa-brands fa-whatsapp text-green-500"></i> WhatsApp Chat</a>
+    </div>
+
+    <footer class="bg-zenith-sand pt-24 pb-12">
+        <div class="max-w-[1400px] mx-auto px-6 text-center">
+            <a href="#" class="font-head text-4xl text-zenith-earth mb-8 block">Zenith.</a>
+            <div class="flex justify-center gap-12 mb-12 text-sm font-semibold text-gray-400 uppercase tracking-widest">
+                <a href="listings.html" class="hover:text-zenith-earth transition">Buy</a>
+                <a href="sell-land.html" class="hover:text-zenith-earth transition">Sell</a>
+                <a href="legal-safety.html" class="hover:text-zenith-earth transition">Verify</a>
+                <a href="contact.html" class="hover:text-zenith-earth transition">Visit</a>
+            </div>
+            <p class="text-xs text-gray-400 uppercase tracking-[0.4em] mb-4">© 2026 Zenith Estates Ltd. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // 1. Image Zoom/Swap Logic
+        function changeImage(src) {
+            const main = document.getElementById('mainDisplay');
+            main.style.opacity = '0';
+            setTimeout(() => {
+                main.src = src;
+                main.style.opacity = '1';
+            }, 300);
+        }
+
+        // 2. Financing Calculator
+        function updateLoanCalc() {
+            const perc = document.getElementById('downPerc').value;
+            const display = document.getElementById('percDisplay');
+            const emi = document.getElementById('emiDisplay');
+            
+            display.innerText = perc + '%';
+            
+            // Logic: Total 12.5 Cr. Downpayment subtracted.
+            // 12.5Cr = 125000000.
+            const principal = 125000000 * (1 - (perc/100));
+            const rate = 0.09 / 12; // 9% annual
+            const months = 180; // 15 years
+            
+            const emiVal = (principal * rate * Math.pow(1 + rate, months)) / (Math.pow(1 + rate, months) - 1);
+            
+            // Format to Lac
+            const lac = (emiVal / 100000).toFixed(1);
+            emi.innerText = "৳ " + lac + " Lac";
+        }
+        updateLoanCalc(); // Initial run
+    </script>
+
+</body>
+</html>

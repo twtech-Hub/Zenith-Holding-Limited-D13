@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Properties for Sale | Zenith Estates</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        zenith: {
+                            white: '#fcfcfc',
+                            sand: '#f5f2ed',
+                            earth: '#c2410c',
+                            clay: '#7c2d12',
+                            slate: '#334155',
+                            text: '#1e293b',
+                            border: '#e2e8f0'
+                        }
+                    },
+                    fontFamily: {
+                        head: ['"DM Serif Display"', 'serif'],
+                        body: ['"Plus Jakarta Sans"', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .list-mode .prop-card { display: flex; flex-direction: row; height: 280px; }
+        .list-mode .prop-img-box { width: 40%; height: 100%; }
+        .list-mode .prop-content { width: 60%; }
+        input[type=range] { accent-color: #c2410c; }
+        .sticky-filter { top: 100px; }
+    </style>
+</head>
+<body class="bg-zenith-white text-zenith-text font-body antialiased">
+
+    <nav id="navbar" class="fixed w-full z-50 py-4 transition-all duration-300 border-b border-gray-100 bg-white/90 backdrop-blur-md">
+        <div class="max-w-[1400px] mx-auto px-6 flex justify-between items-center">
+            <a href="index.html" class="font-head text-3xl font-bold text-zenith-earth">Zenith.</a>
+            <ul class="hidden lg:flex items-center gap-10 text-sm font-semibold uppercase tracking-widest text-zenith-text">
+                <li><a href="index.html" class="hover:text-zenith-earth transition">Home</a></li>
+                <li><a href="listings.html" class="text-zenith-earth border-b-2 border-zenith-earth pb-1">Buy</a></li>
+                <li><a href="new-projects.html" class="hover:text-zenith-earth transition">Projects</a></li>
+                <li><a href="sell-land.html" class="hover:text-zenith-earth transition">Sell</a></li>
+                <li><a href="loan-center.html" class="hover:text-zenith-earth transition">Finance</a></li>
+                <li><a href="legal-safety.html" class="hover:text-zenith-earth transition">Legal</a></li>
+                <li><a href="contact.html" class="hover:text-zenith-earth transition">Contact</a></li>
+            </ul>
+            <div class="flex items-center gap-4">
+                <button class="w-10 h-10 rounded-full bg-zenith-sand flex items-center justify-center text-zenith-earth"><i class="fa-regular fa-heart"></i></button>
+                <button class="lg:hidden text-2xl"><i class="fa-solid fa-bars-staggered"></i></button>
+            </div>
+        </div>
+    </nav>
+
+    <header class="pt-32 pb-8 px-6 bg-zenith-sand/30 border-b border-gray-100">
+        <div class="max-w-[1400px] mx-auto">
+            <nav class="flex text-[10px] font-bold uppercase tracking-[0.2em] text-gray-400 mb-4 gap-2">
+                <a href="index.html" class="hover:text-zenith-earth">Home</a> / <span>Listings</span> / <span class="text-zenith-text">Dhaka</span>
+            </nav>
+            <h1 class="font-head text-4xl md:text-5xl text-zenith-text">Find Your <span class="italic">Sanctuary.</span></h1>
+        </div>
+    </header>
+
+    <div class="lg:hidden sticky top-20 z-40 bg-white border-b border-gray-100 p-4 flex gap-2 overflow-x-auto">
+        <button class="bg-zenith-earth text-white px-4 py-2 rounded-full text-xs font-bold whitespace-nowrap">Price Range</button>
+        <button class="bg-gray-100 text-gray-600 px-4 py-2 rounded-full text-xs font-bold whitespace-nowrap">3+ Bed</button>
+        <button class="bg-gray-100 text-gray-600 px-4 py-2 rounded-full text-xs font-bold whitespace-nowrap">South Facing</button>
+        <button class="bg-gray-100 text-gray-600 px-4 py-2 rounded-full text-xs font-bold whitespace-nowrap">Ready</button>
+    </div>
+
+    <div class="max-w-[1400px] mx-auto px-6 py-12 grid lg:grid-cols-4 gap-12">
+        
+        <aside class="hidden lg:block lg:col-span-1 space-y-10 sticky-filter sticky h-fit">
+            <div>
+                <h3 class="font-head text-xl font-bold mb-6 border-b border-gray-100 pb-2">Refine Search</h3>
+                
+                <div class="mb-8">
+                    <label class="text-[10px] font-bold text-gray-400 uppercase tracking-widest block mb-2">Location</label>
+                    <div class="relative">
+                        <i class="fa-solid fa-magnifying-glass absolute left-3 top-1/2 -translate-y-1/2 text-gray-300"></i>
+                        <input type="text" placeholder="Search Area..." class="w-full pl-9 pr-4 py-2 border border-gray-200 rounded-lg text-sm outline-none focus:border-zenith-earth">
+                    </div>
+                </div>
+
+                <div class="mb-8">
+                    <label class="text-[10px] font-bold text-gray-400 uppercase tracking-widest block mb-2">Price Limit</label>
+                    <input type="range" min="50" max="1000" value="250" class="w-full" id="priceRange" oninput="updatePrice(this.value)">
+                    <div class="flex justify-between text-[11px] font-bold text-zenith-earth mt-2">
+                        <span>50 Lac</span>
+                        <span id="priceDisplay">2.5 Cr</span>
+                        <span>10 Cr+</span>
+                    </div>
+                </div>
+
+                <div class="mb-8">
+                    <label class="text-[10px] font-bold text-gray-400 uppercase tracking-widest block mb-4">Property Type</label>
+                    <div class="grid grid-cols-2 gap-2">
+                        <label class="flex items-center gap-2 cursor-pointer bg-zenith-sand/50 p-2 rounded border border-transparent hover:border-zenith-earth transition">
+                            <input type="checkbox" class="accent-zenith-earth" checked> <span class="text-xs">Apartment</span>
+                        </label>
+                        <label class="flex items-center gap-2 cursor-pointer bg-zenith-sand/50 p-2 rounded border border-transparent hover:border-zenith-earth transition">
+                            <input type="checkbox" class="accent-zenith-earth"> <span class="text-xs">Duplex</span>
+                        </label>
+                        <label class="flex items-center gap-2 cursor-pointer bg-zenith-sand/50 p-2 rounded border border-transparent hover:border-zenith-earth transition">
+                            <input type="checkbox" class="accent-nexus-green"> <span class="text-xs">Land</span>
+                        </label>
+                        <label class="flex items-center gap-2 cursor-pointer bg-zenith-sand/50 p-2 rounded border border-transparent hover:border-zenith-earth transition">
+                            <input type="checkbox" class="accent-zenith-earth"> <span class="text-xs">Studio</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="mb-8">
+                    <label class="text-[10px] font-bold text-gray-400 uppercase tracking-widest block mb-4">Bedrooms</label>
+                    <div class="flex gap-2">
+                        <button class="w-10 h-10 border border-gray-200 rounded-lg text-xs font-bold hover:border-zenith-earth">1</button>
+                        <button class="w-10 h-10 border border-gray-200 rounded-lg text-xs font-bold hover:border-zenith-earth">2</button>
+                        <button class="w-10 h-10 bg-zenith-earth text-white rounded-lg text-xs font-bold">3</button>
+                        <button class="w-10 h-10 border border-gray-200 rounded-lg text-xs font-bold hover:border-zenith-earth">4+</button>
+                    </div>
+                </div>
+
+                <button class="w-full bg-zenith-text text-white py-4 rounded-xl font-bold text-sm hover:bg-zenith-earth transition">Apply Filters</button>
+            </div>
+
+            <div class="bg-zenith-sand p-6 rounded-2xl border border-gray-200/50">
+                <h4 class="font-head text-lg mb-2">Gulshan Insight</h4>
+                <p class="text-xs text-gray-500 leading-relaxed mb-4">Gulshan remains Dhaka's highest appreciation zone (+15% p.a). Check our exclusive off-plan launches.</p>
+                <a href="new-projects.html" class="text-[10px] font-bold text-zenith-earth uppercase tracking-widest hover:underline">View Gulshan Projects</a>
+            </div>
+        </aside>
+
+        <main class="lg:col-span-3">
+            
+            <div class="flex justify-between items-center mb-10 pb-6 border-b border-gray-100">
+                <p class="text-sm font-medium text-gray-500">Showing <span class="text-zenith-text font-bold">120</span> premium results</p>
+                
+                <div class="flex items-center gap-6">
+                    <div class="flex bg-gray-100 p-1 rounded-lg">
+                        <button onclick="setView('grid')" id="btn-grid" class="w-8 h-8 flex items-center justify-center rounded text-zenith-earth bg-white shadow-sm"><i class="fa-solid fa-table-cells-large"></i></button>
+                        <button onclick="setView('list')" id="btn-list" class="w-8 h-8 flex items-center justify-center rounded text-gray-400"><i class="fa-solid fa-list"></i></button>
+                    </div>
+                    <select class="text-sm font-bold bg-transparent outline-none cursor-pointer">
+                        <option>Sort By: Featured</option>
+                        <option>Price: Low to High</option>
+                        <option>Price: High to Low</option>
+                    </select>
+                </div>
+            </div>
+
+            <div id="propertyGrid" class="grid md:grid-cols-2 gap-8">
+                
+                <div class="prop-card bg-white group rounded-3xl overflow-hidden border border-gray-100 shadow-sm hover:shadow-2xl hover:shadow-gray-200 transition-all duration-500">
+                    <div class="prop-img-box relative h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=800" class="w-full h-full object-cover transition duration-1000 group-hover:scale-110">
+                        <span class="absolute top-4 left-4 bg-white/90 backdrop-blur-md text-zenith-earth px-3 py-1 text-[10px] font-bold uppercase rounded-full">New Launch</span>
+                        <button class="absolute top-4 right-4 w-10 h-10 rounded-full bg-white/80 backdrop-blur-md flex items-center justify-center text-gray-400 hover:text-zenith-earth transition"><i class="fa-regular fa-heart"></i></button>
+                    </div>
+                    <div class="prop-content p-8">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="font-head text-2xl text-zenith-text group-hover:text-zenith-earth transition">Gulshan Waterfront</h3>
+                            <p class="text-zenith-earth font-bold font-head text-xl">৳ 4.5 Cr</p>
+                        </div>
+                        <p class="text-sm text-gray-400 mb-6 flex items-center gap-2"><i class="fa-solid fa-location-dot"></i> Road 90, Gulshan 2</p>
+                        <div class="flex items-center gap-6 text-[11px] font-bold text-gray-400 uppercase tracking-widest border-t border-gray-50 pt-6">
+                            <span>3 Bed</span>
+                            <span>3 Bath</span>
+                            <span>2,200 sft</span>
+                        </div>
+                        <a href="details.html" class="block mt-6 text-center py-3 bg-zenith-sand text-zenith-text font-bold text-xs uppercase tracking-widest rounded-xl group-hover:bg-zenith-earth group-hover:text-white transition">Explore Home</a>
+                    </div>
+                </div>
+
+                <div class="prop-card bg-white group rounded-3xl overflow-hidden border border-gray-100 shadow-sm hover:shadow-2xl hover:shadow-gray-200 transition-all duration-500">
+                    <div class="prop-img-box relative h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=800" class="w-full h-full object-cover transition duration-1000 group-hover:scale-110">
+                        <span class="absolute top-4 left-4 bg-zenith-earth text-white px-3 py-1 text-[10px] font-bold uppercase rounded-full">Hot Deal</span>
+                    </div>
+                    <div class="prop-content p-8">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="font-head text-2xl text-zenith-text group-hover:text-zenith-earth transition">Terracotta Penthouse</h3>
+                            <p class="text-zenith-earth font-bold font-head text-xl">৳ 7.2 Cr</p>
+                        </div>
+                        <p class="text-sm text-gray-400 mb-6 flex items-center gap-2"><i class="fa-solid fa-location-dot"></i> Banani DOHS</p>
+                        <div class="flex items-center gap-6 text-[11px] font-bold text-gray-400 uppercase tracking-widest border-t border-gray-50 pt-6">
+                            <span>4 Bed</span>
+                            <span>5 Bath</span>
+                            <span>3,850 sft</span>
+                        </div>
+                        <a href="details.html" class="block mt-6 text-center py-3 bg-zenith-sand text-zenith-text font-bold text-xs uppercase tracking-widest rounded-xl group-hover:bg-zenith-earth group-hover:text-white transition">Explore Home</a>
+                    </div>
+                </div>
+
+                <div class="prop-card bg-white group rounded-3xl overflow-hidden border border-gray-100 shadow-sm hover:shadow-2xl hover:shadow-gray-200 transition-all duration-500">
+                    <div class="prop-img-box relative h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?q=80&w=800" class="w-full h-full object-cover transition duration-1000 group-hover:scale-110">
+                    </div>
+                    <div class="prop-content p-8">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="font-head text-2xl text-zenith-text group-hover:text-zenith-earth transition">Lakefront Duplex</h3>
+                            <p class="text-zenith-earth font-bold font-head text-xl">৳ 12.0 Cr</p>
+                        </div>
+                        <p class="text-sm text-gray-400 mb-6 flex items-center gap-2"><i class="fa-solid fa-location-dot"></i> Baridhara Diplomatic</p>
+                        <div class="flex items-center gap-6 text-[11px] font-bold text-gray-400 uppercase tracking-widest border-t border-gray-50 pt-6">
+                            <span>5 Bed</span>
+                            <span>6 Bath</span>
+                            <span>5,200 sft</span>
+                        </div>
+                        <a href="details.html" class="block mt-6 text-center py-3 bg-zenith-sand text-zenith-text font-bold text-xs uppercase tracking-widest rounded-xl group-hover:bg-zenith-earth group-hover:text-white transition">Explore Home</a>
+                    </div>
+                </div>
+
+                <div class="prop-card bg-white group rounded-3xl overflow-hidden border border-gray-100 shadow-sm hover:shadow-2xl hover:shadow-gray-200 transition-all duration-500">
+                    <div class="prop-img-box relative h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=800" class="w-full h-full object-cover transition duration-1000 group-hover:scale-110">
+                    </div>
+                    <div class="prop-content p-8">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="font-head text-2xl text-zenith-text group-hover:text-zenith-earth transition">Corporate Floor</h3>
+                            <p class="text-zenith-earth font-bold font-head text-xl">৳ 15.0 Cr</p>
+                        </div>
+                        <p class="text-sm text-gray-400 mb-6 flex items-center gap-2"><i class="fa-solid fa-location-dot"></i> Tejgaon Commercial</p>
+                        <div class="flex items-center gap-6 text-[11px] font-bold text-gray-400 uppercase tracking-widest border-t border-gray-50 pt-6">
+                            <span>Grade A</span>
+                            <span>4 Parking</span>
+                            <span>4,500 sft</span>
+                        </div>
+                        <a href="details.html" class="block mt-6 text-center py-3 bg-zenith-sand text-zenith-text font-bold text-xs uppercase tracking-widest rounded-xl group-hover:bg-zenith-earth group-hover:text-white transition">Explore Home</a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="mt-20 flex justify-center items-center gap-4">
+                <button class="w-12 h-12 rounded-full border border-gray-200 flex items-center justify-center text-gray-400 hover:border-zenith-earth hover:text-zenith-earth transition"><i class="fa-solid fa-chevron-left"></i></button>
+                <div class="flex gap-2">
+                    <button class="w-12 h-12 rounded-full bg-zenith-earth text-white font-bold">1</button>
+                    <button class="w-12 h-12 rounded-full border border-gray-100 text-gray-400 font-bold hover:bg-zenith-sand transition">2</button>
+                    <button class="w-12 h-12 rounded-full border border-gray-100 text-gray-400 font-bold hover:bg-zenith-sand transition">3</button>
+                </div>
+                <button class="w-12 h-12 rounded-full border border-gray-200 flex items-center justify-center text-gray-400 hover:border-zenith-earth hover:text-zenith-earth transition"><i class="fa-solid fa-chevron-right"></i></button>
+            </div>
+
+        </main>
+    </div>
+
+    <section class="py-24 px-6 bg-white">
+        <div class="max-w-[1400px] mx-auto rounded-[50px] overflow-hidden relative h-[400px] group">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14602.254272231177!2d90.400799!3d23.798555!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755c7098bbf7e25%3A0xf629737198a22026!2sGulshan%2C%20Dhaka!5e0!3m2!1sen!2sbd!4v1700000000000!5m2!1sen!2sbd" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" class="grayscale group-hover:grayscale-0 transition duration-1000"></iframe>
+            <div class="absolute inset-0 flex items-center justify-center bg-black/10 group-hover:bg-transparent transition pointer-events-none">
+                <button class="bg-white text-zenith-text px-10 py-4 rounded-full font-bold shadow-2xl border border-gray-100 pointer-events-auto hover:bg-zenith-earth hover:text-white transition">View Interactive Map</button>
+            </div>
+        </div>
+    </section>
+
+    <div id="compareBar" class="fixed bottom-0 left-0 w-full bg-zenith-text text-white py-4 px-8 transform translate-y-full transition-transform duration-500 z-50 flex justify-between items-center">
+        <div class="flex gap-4 items-center">
+            <span class="text-xs font-bold uppercase tracking-widest text-zenith-earth">Compare</span>
+            <div id="compareItems" class="flex gap-2">
+                </div>
+        </div>
+        <button class="bg-zenith-earth px-6 py-2 rounded-lg font-bold text-xs uppercase tracking-widest">Compare Now</button>
+    </div>
+
+    <footer class="bg-zenith-sand pt-24 pb-12">
+        <div class="max-w-[1400px] mx-auto px-6 text-center">
+            <a href="#" class="font-head text-4xl text-zenith-earth mb-8 block">Zenith.</a>
+            <div class="flex justify-center gap-12 mb-12 text-sm font-semibold text-gray-400 uppercase tracking-widest">
+                <a href="listings.html" class="hover:text-zenith-earth transition">Buy</a>
+                <a href="sell-land.html" class="hover:text-zenith-earth transition">Sell</a>
+                <a href="legal-safety.html" class="hover:text-zenith-earth transition">Verify</a>
+                <a href="contact.html" class="hover:text-zenith-earth transition">Visit</a>
+            </div>
+            <p class="text-xs text-gray-400 uppercase tracking-[0.4em] mb-4">&copy; 2026 Zenith Estates Ltd. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // 1. Price Slider Logic
+        function updatePrice(val) {
+            const display = document.getElementById('priceDisplay');
+            if (val < 100) {
+                display.innerText = val + " Lac";
+            } else {
+                let crore = (val / 100).toFixed(1);
+                display.innerText = crore + " Cr";
+            }
+        }
+
+        // 2. View Mode Toggle
+        function setView(mode) {
+            const grid = document.getElementById('propertyGrid');
+            const btnGrid = document.getElementById('btn-grid');
+            const btnList = document.getElementById('btn-list');
+
+            if (mode === 'list') {
+                grid.classList.remove('grid', 'md:grid-cols-2');
+                grid.classList.add('flex', 'flex-col', 'list-mode');
+                btnList.classList.add('bg-white', 'shadow-sm', 'text-zenith-earth');
+                btnGrid.classList.remove('bg-white', 'shadow-sm', 'text-zenith-earth');
+                btnGrid.classList.add('text-gray-400');
+            } else {
+                grid.classList.remove('flex', 'flex-col', 'list-mode');
+                grid.classList.add('grid', 'md:grid-cols-2');
+                btnGrid.classList.add('bg-white', 'shadow-sm', 'text-zenith-earth');
+                btnList.classList.remove('bg-white', 'shadow-sm', 'text-zenith-earth');
+                btnList.classList.add('text-gray-400');
+            }
+        }
+    </script>
+
+</body>
+</html>

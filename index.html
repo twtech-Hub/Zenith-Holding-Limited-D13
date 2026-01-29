@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zenith Estates | Your Future, Grounded.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        zenith: {
+                            white: '#fcfcfc',
+                            sand: '#f5f2ed',
+                            earth: '#c2410c', // Terracotta
+                            clay: '#7c2d12',
+                            slate: '#334155',
+                            text: '#1e293b'
+                        }
+                    },
+                    fontFamily: {
+                        head: ['"DM Serif Display"', 'serif'],
+                        body: ['"Plus Jakarta Sans"', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .fade-in { opacity: 0; transform: translateY(30px); transition: all 0.8s ease-out; }
+        .fade-in.visible { opacity: 1; transform: translateY(0); }
+        .search-tab.active { color: #c2410c; border-bottom: 2px solid #c2410c; }
+        .nav-link::after { content: ''; display: block; width: 0; height: 2px; background: #c2410c; transition: width .3s; }
+        .nav-link:hover::after { width: 100%; }
+    </style>
+</head>
+<body class="bg-zenith-white text-zenith-text font-body antialiased selection:bg-zenith-earth selection:text-white">
+
+    <nav id="navbar" class="fixed w-full z-50 py-6 transition-all duration-500 border-b border-transparent bg-transparent">
+        <div class="max-w-[1400px] mx-auto px-6 flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-2 group">
+                <span class="font-head text-3xl font-bold text-zenith-earth">Zenith.</span>
+            </a>
+
+            <ul class="hidden lg:flex items-center gap-10 text-sm font-semibold uppercase tracking-widest text-zenith-text">
+                <li><a href="index.html" class="text-zenith-earth border-b-2 border-zenith-earth pb-1">Home</a></li>
+                <li><a href="listings.html" class="nav-link">Buy</a></li>
+                <li><a href="new-projects.html" class="nav-link">Projects</a></li>
+                <li><a href="sell-land.html" class="nav-link">Sell</a></li>
+                <li><a href="loan-center.html" class="nav-link">Finance</a></li>
+                <li><a href="legal-safety.html" class="nav-link">Legal</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+
+            <div class="flex items-center gap-6">
+                <a href="tel:+8801700000000" class="hidden md:block text-sm font-bold border-b border-zenith-text hover:text-zenith-earth hover:border-zenith-earth transition">+880 1711-000000</a>
+                <button class="lg:hidden text-2xl"><i class="fa-solid fa-bars-staggered"></i></button>
+            </div>
+        </div>
+    </nav>
+
+    <header class="relative min-h-screen flex items-center pt-20 px-6 overflow-hidden">
+        <div class="absolute right-0 top-0 w-1/2 h-full bg-zenith-sand -z-10 rounded-bl-[200px] hidden lg:block"></div>
+        
+        <div class="max-w-[1400px] mx-auto grid lg:grid-cols-2 gap-12 items-center">
+            <div class="fade-in">
+                <span class="inline-block py-1 px-4 rounded-full bg-zenith-earth/10 text-zenith-earth text-xs font-bold uppercase tracking-widest mb-6 border border-zenith-earth/20">The New Standard of Real Estate</span>
+                <h1 class="font-head text-6xl md:text-8xl leading-[0.9] text-zenith-text mb-8">
+                    Discover <br> The Art of <br> <span class="italic text-zenith-earth">Living.</span>
+                </h1>
+                
+                <div class="bg-white p-2 rounded-2xl shadow-2xl shadow-gray-200 border border-gray-100 max-w-xl">
+                    <div class="flex gap-6 px-4 py-3 border-b border-gray-100 mb-2">
+                        <button onclick="setMode('buy')" id="mode-buy" class="search-tab active text-xs font-bold uppercase tracking-widest pb-1">Buy</button>
+                        <button onclick="setMode('rent')" id="mode-rent" class="search-tab text-xs font-bold uppercase tracking-widest pb-1 text-gray-400">Rent</button>
+                        <button onclick="setMode('land')" id="mode-land" class="search-tab text-xs font-bold uppercase tracking-widest pb-1 text-gray-400">Land</button>
+                    </div>
+                    <div class="flex flex-col md:flex-row gap-2">
+                        <div class="flex-1 relative">
+                            <i class="fa-solid fa-location-dot absolute left-4 top-1/2 -translate-y-1/2 text-gray-300"></i>
+                            <input type="text" placeholder="Location (e.g. Banani)" class="w-full pl-10 pr-4 py-4 rounded-xl bg-gray-50 focus:bg-white focus:outline-none transition">
+                        </div>
+                        <button onclick="window.location.href='listings.html'" class="bg-zenith-earth text-white font-bold px-10 py-4 rounded-xl hover:bg-zenith-clay transition shadow-lg shadow-zenith-earth/30">
+                            Find Properties
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="relative hidden lg:block fade-in" style="transition-delay: 200ms;">
+                <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=1200" class="rounded-3xl shadow-2xl border-8 border-white">
+                <div class="absolute -bottom-10 -left-10 bg-white p-8 rounded-2xl shadow-xl border border-gray-50 max-w-xs">
+                    <div class="flex items-center gap-4 mb-4">
+                        <div class="w-12 h-12 bg-zenith-sand rounded-full flex items-center justify-center text-zenith-earth text-xl"><i class="fa-solid fa-quote-left"></i></div>
+                        <p class="text-xs font-bold text-gray-400 uppercase tracking-widest">Client Choice</p>
+                    </div>
+                    <p class="text-sm font-medium italic leading-relaxed text-zenith-text">"Zenith didn't just sell us a flat; they curated a lifestyle for our family."</p>
+                    <p class="text-[10px] font-bold mt-4 text-zenith-earth uppercase tracking-widest">— Mr. & Mrs. Rahman</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="py-16 bg-white border-y border-gray-100 overflow-hidden">
+        <div class="max-w-[1400px] mx-auto px-6 text-center">
+            <p class="text-[10px] uppercase font-bold tracking-[0.4em] text-gray-400 mb-10">Collaborating with Dhaka's Finest Developers</p>
+            <div class="flex flex-wrap justify-center gap-12 md:gap-24 opacity-30 grayscale contrast-125">
+                <div class="font-head text-2xl">SHANTA</div>
+                <div class="font-head text-2xl">CONCORD</div>
+                <div class="font-head text-2xl">ASSET</div>
+                <div class="font-head text-2xl">BASHUNDHARA</div>
+                <div class="font-head text-2xl">NAVANA</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 bg-zenith-sand/50">
+        <div class="max-w-[1200px] mx-auto grid grid-cols-2 md:grid-cols-4 gap-12 text-center">
+            <div class="fade-in">
+                <p class="text-5xl font-head text-zenith-earth mb-2 counter" data-target="15">0</p>
+                <p class="text-xs font-bold uppercase tracking-widest text-gray-500">Years of Service</p>
+            </div>
+            <div class="fade-in">
+                <p class="text-5xl font-head text-zenith-earth mb-2 counter" data-target="240">0</p>
+                <p class="text-xs font-bold uppercase tracking-widest text-gray-500">Verified Units</p>
+            </div>
+            <div class="fade-in">
+                <p class="text-5xl font-head text-zenith-earth mb-2 counter" data-target="85">0</p>
+                <p class="text-xs font-bold uppercase tracking-widest text-gray-500">Legal Experts</p>
+            </div>
+            <div class="fade-in">
+                <p class="text-5xl font-head text-zenith-earth mb-2 counter" data-target="100">0</p>
+                <p class="text-xs font-bold uppercase tracking-widest text-gray-500">% Secure Title</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6">
+        <div class="max-w-[1400px] mx-auto">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="font-head text-4xl md:text-5xl text-zenith-text mb-4">The Zenith Collections</h2>
+                <div class="w-16 h-1 bg-zenith-earth mx-auto"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <a href="listings.html" class="group block fade-in">
+                    <div class="relative h-[450px] rounded-3xl overflow-hidden mb-6">
+                        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=600" class="w-full h-full object-cover transition duration-1000 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition"></div>
+                    </div>
+                    <h3 class="font-head text-2xl text-zenith-text mb-2 group-hover:text-zenith-earth transition">The Penthouses</h3>
+                    <p class="text-sm text-gray-500 leading-relaxed">Sky-high living with panoramic views of the Gulshan lake and skyline.</p>
+                </a>
+                <a href="listings.html" class="group block fade-in" style="transition-delay: 100ms;">
+                    <div class="relative h-[450px] rounded-3xl overflow-hidden mb-6">
+                        <img src="https://images.unsplash.com/photo-1600607687644-c7171b42498f?q=80&w=600" class="w-full h-full object-cover transition duration-1000 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition"></div>
+                    </div>
+                    <h3 class="font-head text-2xl text-zenith-text mb-2 group-hover:text-zenith-earth transition">Family Estates</h3>
+                    <p class="text-sm text-gray-500 leading-relaxed">Spacious duplexes and villas designed for multi-generational comfort.</p>
+                </a>
+                <a href="listings.html" class="group block fade-in" style="transition-delay: 200ms;">
+                    <div class="relative h-[450px] rounded-3xl overflow-hidden mb-6">
+                        <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=600" class="w-full h-full object-cover transition duration-1000 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition"></div>
+                    </div>
+                    <h3 class="font-head text-2xl text-zenith-text mb-2 group-hover:text-zenith-earth transition">Corporate Suites</h3>
+                    <p class="text-sm text-gray-500 leading-relaxed">High-yield commercial spaces in Dhaka's core business districts.</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 bg-zenith-sand/30 border-y border-gray-100">
+        <div class="max-w-[1200px] mx-auto grid md:grid-cols-3 gap-16">
+            <div class="fade-in">
+                <i class="fa-solid fa-shield-halved text-4xl text-zenith-earth mb-6"></i>
+                <h4 class="font-head text-2xl mb-4">Total Transparency</h4>
+                <p class="text-sm text-gray-500 leading-loose">We provide full legal vetting for every project. From CS to Mutation, we verify every single "Via Dalil" for your peace of mind.</p>
+            </div>
+            <div class="fade-in" style="transition-delay: 100ms;">
+                <i class="fa-solid fa-handshake-angle text-4xl text-zenith-earth mb-6"></i>
+                <h4 class="font-head text-2xl mb-4">Expert Advocacy</h4>
+                <p class="text-sm text-gray-500 leading-loose">Our agents act as advisors, not salesmen. We provide data-backed insights into price trends and neighborhood growth.</p>
+            </div>
+            <div class="fade-in" style="transition-delay: 200ms;">
+                <i class="fa-solid fa-leaf text-4xl text-zenith-earth mb-6"></i>
+                <h4 class="font-head text-2xl mb-4">Sustainable Future</h4>
+                <p class="text-sm text-gray-500 leading-loose">Prioritizing green-building certified projects that offer energy efficiency and healthier urban living spaces.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 overflow-hidden">
+        <div class="max-w-[1400px] mx-auto bg-white rounded-[50px] shadow-2xl shadow-gray-200 border border-gray-100 flex flex-col lg:flex-row overflow-hidden">
+            <div class="lg:w-3/5 relative h-[500px] lg:h-auto">
+                <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=800" class="w-full h-full object-cover">
+                <div class="absolute top-8 left-8 bg-zenith-earth text-white px-4 py-1 font-bold text-[10px] uppercase tracking-widest rounded-full">New Release</div>
+            </div>
+            <div class="lg:w-2/5 p-12 lg:p-20 flex flex-col justify-center">
+                <p class="text-xs font-bold text-gray-400 uppercase tracking-widest mb-4">The Zenith Spotlight</p>
+                <h2 class="font-head text-5xl text-zenith-text mb-6">Terracotta <br> Waterfront</h2>
+                <p class="text-gray-500 leading-loose mb-10">A stunning triplex duplex in Baridhara Diplomatic Zone. Features a private courtyard and smart climate control.</p>
+                <div class="flex items-center justify-between border-y border-gray-100 py-6 mb-10">
+                    <div>
+                        <p class="text-2xl font-head text-zenith-earth">৳ 12.5 Cr</p>
+                        <p class="text-[10px] font-bold text-gray-400 uppercase tracking-widest">Starting Price</p>
+                    </div>
+                    <div class="text-right">
+                        <p class="text-xl font-medium text-zenith-text">5,200 sft</p>
+                        <p class="text-[10px] font-bold text-gray-400 uppercase tracking-widest">Total Area</p>
+                    </div>
+                </div>
+                <a href="details.html" class="inline-block bg-zenith-text text-white text-center py-4 rounded-xl font-bold hover:bg-zenith-earth transition">Schedule Private Tour</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-zenith-text text-white relative overflow-hidden">
+        <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=2000')] bg-cover bg-center opacity-20"></div>
+        <div class="max-w-[1400px] mx-auto px-6 relative z-10 text-center">
+            <h2 class="font-head text-4xl md:text-6xl mb-10">Experience Your <br> Future Home.</h2>
+            <button class="w-24 h-24 rounded-full border border-white/30 flex items-center justify-center text-white text-3xl hover:bg-zenith-earth hover:border-zenith-earth transition duration-500 mb-10 mx-auto">
+                <i class="fa-solid fa-play ml-1"></i>
+            </button>
+            <p class="text-xs font-bold uppercase tracking-[0.5em] text-white/50">Cinematic Property Tours</p>
+        </div>
+    </section>
+
+    <section class="py-24 px-6">
+        <div class="max-w-[1400px] mx-auto">
+            <div class="flex justify-between items-end mb-16 fade-in">
+                <div>
+                    <h2 class="font-head text-4xl text-zenith-text mb-2">Market Insights</h2>
+                    <p class="text-sm text-gray-500">Keeping you ahead of Dhaka's price trends.</p>
+                </div>
+                <a href="blog.html" class="text-zenith-earth text-sm font-bold border-b border-zenith-earth pb-1">View Journal</a>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <article class="fade-in">
+                    <div class="h-64 rounded-3xl overflow-hidden mb-6">
+                        <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?q=80&w=600" class="w-full h-full object-cover">
+                    </div>
+                    <p class="text-[10px] font-bold text-zenith-earth uppercase tracking-widest mb-3">Investment</p>
+                    <h4 class="font-head text-2xl text-zenith-text mb-3 leading-snug">The Impact of Metro Rail on Mirpur Property Prices</h4>
+                    <p class="text-sm text-gray-500 leading-relaxed mb-4">Analyzing the 15% price surge in Mirpur DOHS over the last 12 months...</p>
+                    <a href="blog.html" class="text-xs font-bold uppercase text-zenith-text hover:text-zenith-earth transition">Read More</a>
+                </article>
+                <article class="fade-in" style="transition-delay: 100ms;">
+                    <div class="h-64 rounded-3xl overflow-hidden mb-6">
+                        <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?q=80&w=600" class="w-full h-full object-cover">
+                    </div>
+                    <p class="text-[10px] font-bold text-zenith-earth uppercase tracking-widest mb-3">Legal Advice</p>
+                    <h4 class="font-head text-2xl text-zenith-text mb-3 leading-snug">Checklist: Buying Your First Plot in Purbachal</h4>
+                    <p class="text-sm text-gray-500 leading-relaxed mb-4">Everything from RAJUK allotment letters to latest Mutation copies...</p>
+                    <a href="blog.html" class="text-xs font-bold uppercase text-zenith-text hover:text-zenith-earth transition">Read More</a>
+                </article>
+                <article class="fade-in" style="transition-delay: 200ms;">
+                    <div class="h-64 rounded-3xl overflow-hidden mb-6">
+                        <img src="https://images.unsplash.com/photo-1531835551805-16d864c8d311?q=80&w=600" class="w-full h-full object-cover">
+                    </div>
+                    <p class="text-[10px] font-bold text-zenith-earth uppercase tracking-widest mb-3">Market Trends</p>
+                    <h4 class="font-head text-2xl text-zenith-text mb-3 leading-snug">Rod & Cement Price Update: Q1 2026 Forecast</h4>
+                    <p class="text-sm text-gray-500 leading-relaxed mb-4">How construction material costs will affect new project handovers...</p>
+                    <a href="blog.html" class="text-xs font-bold uppercase text-zenith-text hover:text-zenith-earth transition">Read More</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 bg-zenith-sand border-t border-gray-100">
+        <div class="max-w-[800px] mx-auto text-center fade-in">
+            <h2 class="font-head text-4xl text-zenith-text mb-4">Join the Inner Circle</h2>
+            <p class="text-gray-500 mb-10">Exclusive off-market listings delivered to your inbox once a week.</p>
+            <form class="flex flex-col md:flex-row gap-2 bg-white p-2 rounded-2xl shadow-xl">
+                <input type="email" placeholder="Email Address" class="flex-1 px-6 py-3 rounded-xl outline-none text-sm">
+                <button class="bg-zenith-earth text-white font-bold px-10 py-3 rounded-xl hover:bg-zenith-clay transition">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="bg-white pt-24 pb-12 border-t border-gray-100">
+        <div class="max-w-[1400px] mx-auto px-6 grid md:grid-cols-4 gap-16 mb-20">
+            <div class="col-span-1 md:col-span-1">
+                <a href="#" class="font-head text-3xl text-zenith-earth mb-8 block">Zenith.</a>
+                <p class="text-sm text-gray-500 leading-loose">We provide a grounded approach to luxury real estate in Bangladesh. Built on trust, driven by data.</p>
+            </div>
+            <div>
+                <h4 class="font-bold text-sm uppercase tracking-widest text-zenith-text mb-8">Navigation</h4>
+                <ul class="space-y-4 text-sm text-gray-500">
+                    <li><a href="listings.html" class="hover:text-zenith-earth transition">Properties</a></li>
+                    <li><a href="new-projects.html" class="hover:text-zenith-earth transition">New Launches</a></li>
+                    <li><a href="sell-land.html" class="hover:text-zenith-earth transition">Sell Property</a></li>
+                    <li><a href="loan-center.html" class="hover:text-zenith-earth transition">Home Loan</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold text-sm uppercase tracking-widest text-zenith-text mb-8">Support</h4>
+                <ul class="space-y-4 text-sm text-gray-500">
+                    <li><a href="legal-safety.html" class="hover:text-zenith-earth transition">Legal Vetting</a></li>
+                    <li><a href="contact.html" class="hover:text-zenith-earth transition">Contact Us</a></li>
+                    <li><a href="#" class="hover:text-zenith-earth transition">Privacy Policy</a></li>
+                    <li><a href="#" class="hover:text-zenith-earth transition">Terms of Service</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold text-sm uppercase tracking-widest text-zenith-text mb-8">Office</h4>
+                <ul class="space-y-4 text-sm text-gray-500">
+                    <li class="flex items-start gap-3"><i class="fa-solid fa-location-dot mt-1 text-zenith-earth"></i> Level 10, Crystal Tower, Gulshan 1, Dhaka</li>
+                    <li class="flex items-center gap-3"><i class="fa-solid fa-phone text-zenith-earth"></i> +880 1711-000000</li>
+                    <li class="flex items-center gap-3"><i class="fa-solid fa-envelope text-zenith-earth"></i> info@zenith.bd</li>
+                </ul>
+            </div>
+        </div>
+        <div class="border-t border-gray-100 pt-12 text-center">
+            <p class="text-xs text-gray-400 uppercase tracking-widest">&copy; 2026 Zenith Estates Ltd. Handcrafted for Bangladesh.</p>
+        </div>
+    </footer>
+
+    <script>
+        // 1. Sticky Navbar
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                nav.classList.add('bg-white/90', 'backdrop-blur-md', 'py-4', 'shadow-sm', 'border-gray-100');
+                nav.classList.remove('bg-transparent', 'py-6', 'border-transparent');
+            } else {
+                nav.classList.remove('bg-white/90', 'backdrop-blur-md', 'py-4', 'shadow-sm', 'border-gray-100');
+                nav.classList.add('bg-transparent', 'py-6', 'border-transparent');
+            }
+        });
+
+        // 2. Search Tab Switcher
+        function setMode(mode) {
+            document.querySelectorAll('.search-tab').forEach(tab => {
+                tab.classList.remove('active', 'text-zenith-earth');
+                tab.classList.add('text-gray-400');
+            });
+            document.getElementById('mode-' + mode).classList.add('active', 'text-zenith-earth');
+        }
+
+        // 3. Scroll Reveal
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) entry.target.classList.add('visible');
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+        // 4. Counter Animation
+        const counters = document.querySelectorAll('.counter');
+        counters.forEach(counter => {
+            const target = +counter.getAttribute('data-target');
+            const count = () => {
+                const current = +counter.innerText;
+                const inc = target / 50;
+                if (current < target) {
+                    counter.innerText = Math.ceil(current + inc);
+                    setTimeout(count, 30);
+                } else {
+                    counter.innerText = target + (target > 20 ? '+' : '');
+                }
+            };
+            const counterObserver = new IntersectionObserver((entries) => {
+                if(entries[0].isIntersecting) {
+                    count();
+                    counterObserver.unobserve(counter);
+                }
+            });
+            counterObserver.observe(counter);
+        });
+    </script>
+
+</body>
+</html>

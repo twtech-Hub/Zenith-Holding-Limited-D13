@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Legal & Vetting | Zenith Estates</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        zenith: {
+                            white: '#fcfcfc',
+                            sand: '#f5f2ed',
+                            earth: '#c2410c',
+                            clay: '#7c2d12',
+                            slate: '#334155',
+                            text: '#1e293b',
+                            border: '#e2e8f0'
+                        }
+                    },
+                    fontFamily: {
+                        head: ['"DM Serif Display"', 'serif'],
+                        body: ['"Plus Jakarta Sans"', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .doc-tab.active { background-color: #c2410c; color: white; border-color: #c2410c; }
+        .audit-step { opacity: 0; transform: translateY(20px); transition: 0.6s ease; }
+        .audit-step.visible { opacity: 1; transform: translateY(0); }
+    </style>
+</head>
+<body class="bg-zenith-white text-zenith-text font-body antialiased">
+
+    <nav id="navbar" class="fixed w-full z-50 py-4 transition-all duration-300 border-b border-gray-100 bg-white/90 backdrop-blur-md">
+        <div class="max-w-[1400px] mx-auto px-6 flex justify-between items-center">
+            <a href="index.html" class="font-head text-3xl font-bold text-zenith-earth">Zenith.</a>
+            <ul class="hidden lg:flex items-center gap-10 text-sm font-semibold uppercase tracking-widest text-zenith-text">
+                <li><a href="index.html" class="hover:text-zenith-earth transition">Home</a></li>
+                <li><a href="listings.html" class="hover:text-zenith-earth transition">Buy</a></li>
+                <li><a href="new-projects.html" class="hover:text-zenith-earth transition">Projects</a></li>
+                <li><a href="sell-land.html" class="hover:text-zenith-earth transition">Sell</a></li>
+                <li><a href="loan-center.html" class="hover:text-zenith-earth transition">Finance</a></li>
+                <li><a href="legal-safety.html" class="text-zenith-earth border-b-2 border-zenith-earth pb-1">Legal</a></li>
+                <li><a href="contact.html" class="hover:text-zenith-earth transition">Contact</a></li>
+            </ul>
+            <div class="flex items-center gap-6">
+                <button class="bg-zenith-sand text-zenith-earth px-6 py-2 rounded-full text-[10px] font-bold uppercase tracking-widest border border-zenith-earth/20">Vetted Assets Only</button>
+            </div>
+        </div>
+    </nav>
+
+    <header class="pt-44 pb-20 px-6 bg-white border-b border-gray-100 text-center relative overflow-hidden">
+        <div class="max-w-4xl mx-auto relative z-10">
+            <i class="fa-solid fa-shield-halved text-5xl text-zenith-earth mb-8"></i>
+            <h1 class="font-head text-5xl md:text-7xl text-zenith-text mb-8">Zero Dispute, <br> <span class="italic">Pure Ownership.</span></h1>
+            <p class="text-lg text-gray-500 max-w-2xl mx-auto leading-relaxed">Every property in the Zenith portfolio undergoes a rigorous 48-point legal audit. We check the chain of title (Bia Dalil) back to 25 years.</p>
+        </div>
+    </header>
+
+    <section class="py-20 px-6 bg-zenith-sand/20">
+        <div class="max-w-[1200px] mx-auto grid md:grid-cols-3 gap-12">
+            <div class="text-center">
+                <div class="w-16 h-16 bg-white rounded-2xl flex items-center justify-center text-zenith-earth text-2xl mx-auto mb-6 shadow-sm"><i class="fa-solid fa-magnifying-glass-location"></i></div>
+                <h4 class="font-head text-2xl mb-4">Chain of Title</h4>
+                <p class="text-sm text-gray-500 leading-relaxed">Verification of all historical deeds to ensure no missing links or fraudulent signatures in the ownership history.</p>
+            </div>
+            <div class="text-center">
+                <div class="w-16 h-16 bg-white rounded-2xl flex items-center justify-center text-zenith-earth text-2xl mx-auto mb-6 shadow-sm"><i class="fa-solid fa-file-signature"></i></div>
+                <h4 class="font-head text-2xl mb-4">Mutationporcha</h4>
+                <p class="text-sm text-gray-500 leading-relaxed">Validation of the latest Namjari and DCR from the AC Land office, matching the current seller's records.</p>
+            </div>
+            <div class="text-center">
+                <div class="w-16 h-16 bg-white rounded-2xl flex items-center justify-center text-zenith-earth text-2xl mx-auto mb-6 shadow-sm"><i class="fa-solid fa-building-columns"></i></div>
+                <h4 class="font-head text-2xl mb-4">NEC Reports</h4>
+                <p class="text-sm text-gray-500 leading-relaxed">Non-Encumbrance Certificate searches at the Sub-Registry office to ensure no hidden bank liens or court cases.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6">
+        <div class="max-w-[1000px] mx-auto">
+            <h2 class="font-head text-4xl text-center mb-16">The Zenith Vetting Audit</h2>
+            <div class="space-y-8 relative">
+                <div class="absolute left-6 top-0 bottom-0 w-px bg-gray-200"></div>
+
+                <div class="flex gap-10 audit-step visible">
+                    <div class="w-12 h-12 rounded-full bg-zenith-earth text-white flex items-center justify-center font-bold z-10 shrink-0 shadow-lg shadow-zenith-earth/30">01</div>
+                    <div class="pt-2">
+                        <h5 class="font-bold text-xl mb-2">Primary Document Collection</h5>
+                        <p class="text-sm text-gray-500 max-w-xl">Collection of Title Deed, CS/RS Khatiyans, and Building Approved Plans (RAJUK/CDA).</p>
+                    </div>
+                </div>
+
+                <div class="flex gap-10 audit-step visible">
+                    <div class="w-12 h-12 rounded-full bg-white border-2 border-gray-200 text-gray-400 flex items-center justify-center font-bold z-10 shrink-0">02</div>
+                    <div class="pt-2">
+                        <h5 class="font-bold text-xl mb-2">Physical Volume Book Search</h5>
+                        <p class="text-sm text-gray-500 max-w-xl">Our legal team visits the Sub-Registry office to physically verify the volume records against the provided deeds.</p>
+                    </div>
+                </div>
+
+                <div class="flex gap-10 audit-step visible">
+                    <div class="w-12 h-12 rounded-full bg-white border-2 border-gray-200 text-gray-400 flex items-center justify-center font-bold z-10 shrink-0">03</div>
+                    <div class="pt-2">
+                        <h5 class="font-bold text-xl mb-2">On-Site Possession Check</h5>
+                        <p class="text-sm text-gray-500 max-w-xl">Verifying that the actual land or apartment is in the physical possession of the seller without any encroachment.</p>
+                    </div>
+                </div>
+
+                <div class="flex gap-10 audit-step visible">
+                    <div class="w-12 h-12 rounded-full bg-white border-2 border-gray-200 text-gray-400 flex items-center justify-center font-bold z-10 shrink-0">04</div>
+                    <div class="pt-2">
+                        <h5 class="font-bold text-xl mb-2">Green-Light Clearance</h5>
+                        <p class="text-sm text-gray-500 max-w-xl">Final legal opinion issued by our High Court panel lawyers confirming the property is safe for transaction.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 bg-zenith-sand">
+        <div class="max-w-[1100px] mx-auto bg-white rounded-[50px] border border-gray-100 p-8 md:p-16 shadow-2xl relative overflow-hidden">
+            <h2 class="font-head text-4xl text-center mb-4">Registration Estimator</h2>
+            <p class="text-center text-gray-400 mb-12">Calculate Govt. fees for property transfer in Bangladesh.</p>
+            
+            <div class="grid lg:grid-cols-2 gap-16">
+                <div class="space-y-8">
+                    <div>
+                        <label class="text-[10px] font-bold text-gray-400 uppercase tracking-widest block mb-3">Deed Value (In Taka)</label>
+                        <input type="number" id="deedValue" placeholder="e.g. 5000000" class="w-full bg-zenith-sand border-none rounded-xl px-4 py-4 text-sm focus:ring-1 focus:ring-zenith-earth outline-none">
+                    </div>
+                    <button onclick="calculateFees()" class="w-full bg-zenith-text text-white font-bold py-4 rounded-xl hover:bg-zenith-earth transition shadow-xl">Calculate Total Fees</button>
+                    
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="p-4 rounded-xl bg-zenith-sand/50 border border-gray-100">
+                            <p class="text-[9px] font-bold text-gray-400 uppercase">Stamp Duty (1.5%)</p>
+                            <p id="resStamp" class="font-bold text-sm">৳ 0</p>
+                        </div>
+                        <div class="p-4 rounded-xl bg-zenith-sand/50 border border-gray-100">
+                            <p class="text-[9px] font-bold text-gray-400 uppercase">Local Govt (3.0%)</p>
+                            <p id="resLocal" class="font-bold text-sm">৳ 0</p>
+                        </div>
+                        <div class="p-4 rounded-xl bg-zenith-sand/50 border border-gray-100">
+                            <p class="text-[9px] font-bold text-gray-400 uppercase">Reg. Fee (1.0%)</p>
+                            <p id="resReg" class="font-bold text-sm">৳ 0</p>
+                        </div>
+                        <div class="p-4 rounded-xl bg-zenith-sand/50 border border-gray-100">
+                            <p class="text-[9px] font-bold text-gray-400 uppercase">VAT (Approx 2%)</p>
+                            <p id="resVat" class="font-bold text-sm">৳ 0</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-zenith-sand/30 rounded-[40px] p-10 flex flex-col justify-center text-center border border-white">
+                    <p class="text-[10px] font-bold text-gray-400 uppercase tracking-[0.3em] mb-4">Total Estimated Cost</p>
+                    <h3 id="totalDisplay" class="text-5xl md:text-6xl font-head text-zenith-text">৳ 0.00</h3>
+                    <p class="text-[10px] text-gray-400 mt-6 leading-relaxed italic">*Excluding AIT and Lawyer consultation fees. Rates subject to Govt. SRO updates.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6">
+        <div class="max-w-[1000px] mx-auto text-center">
+            <h2 class="font-head text-4xl mb-12">Essential Checklist</h2>
+            
+            <div class="flex justify-center gap-4 mb-10">
+                <button onclick="switchChecklist('apt')" id="btn-apt" class="doc-tab active px-8 py-3 rounded-full border border-gray-100 text-xs font-bold uppercase tracking-widest transition">For Apartments</button>
+                <button onclick="switchChecklist('land')" id="btn-land" class="doc-tab px-8 py-3 rounded-full border border-gray-100 text-xs font-bold uppercase tracking-widest transition">For Land</button>
+            </div>
+
+            <div id="check-apt" class="grid md:grid-cols-2 gap-4 text-left">
+                <div class="p-6 bg-white border border-gray-100 rounded-2xl flex items-center gap-4 text-sm font-semibold">
+                    <i class="fa-solid fa-circle-check text-zenith-earth"></i> Allotment Letter & Possession
+                </div>
+                <div class="p-6 bg-white border border-gray-100 rounded-2xl flex items-center gap-4 text-sm font-semibold">
+                    <i class="fa-solid fa-circle-check text-zenith-earth"></i> Approved Layout (RAJUK/CDA)
+                </div>
+                <div class="p-6 bg-white border border-gray-100 rounded-2xl flex items-center gap-4 text-sm font-semibold">
+                    <i class="fa-solid fa-circle-check text-zenith-earth"></i> Sale Permission (if required)
+                </div>
+                <div class="p-6 bg-white border border-gray-100 rounded-2xl flex items-center gap-4 text-sm font-semibold">
+                    <i class="fa-solid fa-circle-check text-zenith-earth"></i> Occupancy Certificate
+                </div>
+            </div>
+
+            <div id="check-land" class="hidden grid md:grid-cols-2 gap-4 text-left">
+                <div class="p-6 bg-white border border-gray-100 rounded-2xl flex items-center gap-4 text-sm font-semibold">
+                    <i class="fa-solid fa-circle-check text-zenith-earth"></i> CS, SA, RS, BS Khatiyans
+                </div>
+                <div class="p-6 bg-white border border-gray-100 rounded-2xl flex items-center gap-4 text-sm font-semibold">
+                    <i class="fa-solid fa-circle-check text-zenith-earth"></i> Mutation Porcha & DCR
+                </div>
+                <div class="p-6 bg-white border border-gray-100 rounded-2xl flex items-center gap-4 text-sm font-semibold">
+                    <i class="fa-solid fa-circle-check text-zenith-earth"></i> Updated Khajna Receipt
+                </div>
+                <div class="p-6 bg-white border border-gray-100 rounded-2xl flex items-center gap-4 text-sm font-semibold">
+                    <i class="fa-solid fa-circle-check text-zenith-earth"></i> Mouza Map Trace
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 bg-zenith-text text-white">
+        <div class="max-w-[1200px] mx-auto grid md:grid-cols-2 gap-20 items-center">
+            <div>
+                <h3 class="font-head text-4xl mb-8">Integrated with <br> Authorities.</h3>
+                <p class="text-gray-400 leading-relaxed mb-10">We maintain direct liaison with Dhaka and Chittagong development authorities to fast-track approvals and verify plot authenticity.</p>
+                <div class="flex flex-wrap gap-4">
+                    <span class="px-5 py-2 border border-white/20 rounded-lg text-xs font-bold uppercase tracking-widest text-white/60">RAJUK</span>
+                    <span class="px-5 py-2 border border-white/20 rounded-lg text-xs font-bold uppercase tracking-widest text-white/60">CDA</span>
+                    <span class="px-5 py-2 border border-white/20 rounded-lg text-xs font-bold uppercase tracking-widest text-white/60">NHA</span>
+                    <span class="px-5 py-2 border border-white/20 rounded-lg text-xs font-bold uppercase tracking-widest text-white/60">Cantonment</span>
+                </div>
+            </div>
+            <div class="bg-white/5 p-12 rounded-[50px] border border-white/10 text-center">
+                <i class="fa-solid fa-city text-6xl text-zenith-earth mb-8 opacity-20"></i>
+                <h4 class="font-head text-2xl mb-4">Property Health Check</h4>
+                <p class="text-sm text-gray-500 mb-8">Want us to vet a property you've found elsewhere? Request our independent audit service.</p>
+                <button class="bg-white text-zenith-text px-8 py-3 rounded-xl font-bold hover:bg-zenith-earth hover:text-white transition">Inquire for Audit</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 bg-white border-y border-gray-100">
+        <div class="max-w-[1200px] mx-auto text-center">
+            <h2 class="font-head text-4xl mb-16">Expert Awareness</h2>
+            <div class="grid md:grid-cols-2 gap-8 text-left">
+                <div class="p-8 bg-zenith-sand/50 rounded-[40px] border border-gray-100">
+                    <h5 class="font-bold text-lg mb-4 text-red-600">The Power of Attorney Risk</h5>
+                    <p class="text-sm text-gray-500 leading-relaxed">Many disputes arise from "Irrevocable PoA" given to developers. We ensure your PoA has specific expiry and completion clauses to protect the owner.</p>
+                </div>
+                <div class="p-8 bg-zenith-sand/50 rounded-[40px] border border-gray-100">
+                    <h5 class="font-bold text-lg mb-4 text-red-600">Missing Bia Dalil</h5>
+                    <p class="text-sm text-gray-500 leading-relaxed">A missing deed in the ownership chain can nullify your title in court. Our lawyers trace records back to the very first CS record.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6">
+        <div class="max-w-[1400px] mx-auto text-center">
+            <h2 class="font-head text-4xl mb-12">In-House Council</h2>
+            <div class="grid md:grid-cols-3 gap-12">
+                <div>
+                    <img src="https://randomuser.me/api/portraits/men/55.jpg" class="w-24 h-24 rounded-full mx-auto mb-6 grayscale shadow-lg">
+                    <h5 class="font-bold text-lg">Adv. Monirul Islam</h5>
+                    <p class="text-[10px] font-bold text-gray-400 uppercase tracking-widest mt-2">Title Expert (High Court)</p>
+                </div>
+                <div>
+                    <img src="https://randomuser.me/api/portraits/women/42.jpg" class="w-24 h-24 rounded-full mx-auto mb-6 grayscale shadow-lg">
+                    <h5 class="font-bold text-lg">Barrister Sarah Ahmed</h5>
+                    <p class="text-[10px] font-bold text-gray-400 uppercase tracking-widest mt-2">Corporate & JV Lead</p>
+                </div>
+                <div>
+                    <img src="https://randomuser.me/api/portraits/men/12.jpg" class="w-24 h-24 rounded-full mx-auto mb-6 grayscale shadow-lg">
+                    <h5 class="font-bold text-lg">Adv. Jamil Hossain</h5>
+                    <p class="text-[10px] font-bold text-gray-400 uppercase tracking-widest mt-2">Registry Liaison Manager</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 bg-zenith-sand/50 border-y border-gray-100">
+        <div class="max-w-[800px] mx-auto bg-white p-12 rounded-[50px] shadow-sm relative">
+            <i class="fa-solid fa-quote-left text-4xl text-zenith-earth/20 absolute top-10 left-10"></i>
+            <h3 class="font-head text-2xl mb-6 italic">Preventing a ৳15Cr Loss.</h3>
+            <p class="text-sm text-gray-500 leading-loose mb-6">"During a vetting process for a Baridhara plot, our team discovered a hidden family dispute in the Warishan Certificate that wasn't mentioned in the current deed. Our client was saved from an immediate stay order and a decade-long legal battle."</p>
+            <p class="text-xs font-bold uppercase tracking-widest text-zenith-earth">— Audit Case Ref #1129</p>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 bg-white">
+        <div class="max-w-[800px] mx-auto">
+            <h2 class="font-head text-4xl text-center mb-16">Vetting FAQ</h2>
+            <div class="space-y-4">
+                <details class="group bg-zenith-sand/50 p-6 rounded-3xl border border-gray-100 cursor-pointer">
+                    <summary class="flex justify-between items-center font-bold text-zenith-text">What is a Bia Dalil? <i class="fa-solid fa-plus text-zenith-earth transition group-open:rotate-45"></i></summary>
+                    <p class="text-sm text-gray-500 mt-4 leading-relaxed">It is the "Chain of Deeds". If a property has been sold 4 times, all 4 previous deeds are required to establish the current owner's right to sell.</p>
+                </details>
+                <details class="group bg-zenith-sand/50 p-6 rounded-3xl border border-gray-100 cursor-pointer">
+                    <summary class="flex justify-between items-center font-bold text-zenith-text">What is an NEC? <i class="fa-solid fa-plus text-zenith-earth transition group-open:rotate-45"></i></summary>
+                    <p class="text-sm text-gray-500 mt-4 leading-relaxed">Non-Encumbrance Certificate. It proves that the property is not currently mortgaged or under any legal lien. We search for at least a 12-year history.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 bg-zenith-white">
+        <div class="max-w-[800px] mx-auto bg-white p-12 rounded-[50px] shadow-2xl shadow-gray-200 border border-gray-100">
+            <h2 class="font-head text-4xl text-center mb-4">Request Legal Support</h2>
+            <p class="text-center text-gray-400 mb-12">Submit details for a confidential title check.</p>
+            <form class="space-y-6">
+                <div class="grid md:grid-cols-2 gap-4">
+                    <input type="text" placeholder="Your Name" class="w-full bg-zenith-sand border-none rounded-xl px-4 py-4 text-sm outline-none focus:ring-1 focus:ring-zenith-earth">
+                    <input type="text" placeholder="Phone Number" class="w-full bg-zenith-sand border-none rounded-xl px-4 py-4 text-sm outline-none focus:ring-1 focus:ring-zenith-earth">
+                </div>
+                <textarea placeholder="Property Details or ID number..." rows="4" class="w-full bg-zenith-sand border-none rounded-xl px-4 py-4 text-sm outline-none focus:ring-1 focus:ring-zenith-earth"></textarea>
+                <button class="w-full bg-zenith-text text-white py-4 rounded-xl font-bold hover:bg-zenith-earth transition shadow-xl">Consult Council</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="bg-zenith-sand pt-24 pb-12 border-t border-gray-100">
+        <div class="max-w-[1400px] mx-auto px-6 text-center">
+            <a href="#" class="font-head text-4xl text-zenith-earth mb-8 block">Zenith.</a>
+            <div class="flex flex-wrap justify-center gap-12 mb-12 text-sm font-semibold text-gray-400 uppercase tracking-widest">
+                <a href="listings.html">Buy</a>
+                <a href="new-projects.html">Projects</a>
+                <a href="sell-land.html">Sell</a>
+                <a href="loan-center.html">Finance</a>
+                <a href="legal-safety.html" class="text-zenith-earth">Legal</a>
+                <a href="contact.html">Visit</a>
+            </div>
+            <p class="text-xs text-gray-400 uppercase tracking-[0.4em]">© 2026 Zenith Estates Ltd. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // 1. Registration Fee Calculator
+        function calculateFees() {
+            const val = parseFloat(document.getElementById('deedValue').value);
+            if(!val) return;
+
+            const stamp = val * 0.015;
+            const local = val * 0.03;
+            const reg = val * 0.01;
+            const vat = val * 0.02;
+            const total = stamp + local + reg + vat;
+
+            document.getElementById('resStamp').innerText = "৳ " + Math.round(stamp).toLocaleString();
+            document.getElementById('resLocal').innerText = "৳ " + Math.round(local).toLocaleString();
+            document.getElementById('resReg').innerText = "৳ " + Math.round(reg).toLocaleString();
+            document.getElementById('resVat').innerText = "৳ " + Math.round(vat).toLocaleString();
+            document.getElementById('totalDisplay').innerText = "৳ " + Math.round(total).toLocaleString();
+        }
+
+        // 2. Checklist Switcher
+        function switchChecklist(type) {
+            document.querySelectorAll('.doc-tab').forEach(btn => btn.classList.remove('active'));
+            document.getElementById('btn-' + type).classList.add('active');
+
+            if(type === 'apt') {
+                document.getElementById('check-apt').classList.remove('hidden');
+                document.getElementById('check-apt').classList.add('grid');
+                document.getElementById('check-land').classList.add('hidden');
+            } else {
+                document.getElementById('check-land').classList.remove('hidden');
+                document.getElementById('check-land').classList.add('grid');
+                document.getElementById('check-apt').classList.add('hidden');
+            }
+        }
+    </script>
+</body>
+</html>
